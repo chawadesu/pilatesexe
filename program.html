@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Build a Program — pilates.exe</title>
+<meta name="description" content="Drag exercises from the classical canon into a sequence, name it, save it to your account." />
+<link rel="canonical" href="https://pilatesexe.vercel.app/program.html" />
+<meta name="robots" content="index,follow" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="pilates.exe" />
+<meta property="og:title" content="Build a Program — pilates.exe" />
+<meta property="og:description" content="Assemble your own session — drag, sequence, save." />
+<meta property="og:url" content="https://pilatesexe.vercel.app/program.html" />
+<meta property="og:image" content="https://pilatesexe.vercel.app/images/hero-cadillac.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<meta name="theme-color" content="#8b0000" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=Bai+Jamjuree:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="shared/site.css" />
+<link rel="stylesheet" href="shared/program.css" />
+<link rel="stylesheet" href="shared/encyclopedia.css" />
+<script
+  async
+  crossorigin="anonymous"
+  data-clerk-publishable-key="pk_test_c3Rhci1mb3dsLTk4LmNsZXJrLmFjY291bnRzLmRldiQ"
+  src="https://cdn.jsdelivr.net/npm/@clerk/clerk-js@5/dist/clerk.browser.js"
+></script>
+</head>
+<body data-page="program">
+
+<main>
+<section id="program" class="program-section pad" style="padding-top:clamp(96px,14vh,160px);">
+  <div class="section-head reveal">
+    <div class="num" data-i18n="program.num">§ 06 · Studio</div>
+    <div class="title"><span data-i18n="program.title.a">Build a</span> <em data-i18n="program.title.b">program</em></div>
+    <div class="meta" data-i18n="program.meta">drag · sequence · save</div>
+  </div>
+  <p class="reveal" style="font-family:'Newsreader',serif;font-size:clamp(16px,1.6vw,21px);line-height:1.45;max-width:62ch;color:var(--ink-2);margin:24px 0 28px;" data-i18n="program.lede">
+    Assemble your own session. Drag exercises from the classical canon into a sequence, name it, and save it to your account — your programs are always one click away from your name.
+  </p>
+  <div id="program-root" class="reveal"></div>
+</section>
+</main>
+
+<script src="shared/i18n.js"></script>
+<script src="shared/site-chrome.js"></script>
+<script src="shared/anatomy.js"></script>
+<script src="shared/anatomy-body.js"></script>
+<script src="shared/anatomy-stott.js"></script>
+<script src="shared/exercise-svg.js"></script>
+<script src="shared/exercise-videos.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="shared/anatomy-component.jsx"></script>
+<script type="text/babel" src="shared/program-component.jsx"></script>
+<script type="text/babel">
+  // ModalRoot — exercise preview clicks open detail.
+  const modalDiv = document.createElement("div");
+  modalDiv.id = "modal-root";
+  document.body.appendChild(modalDiv);
+  ReactDOM.createRoot(modalDiv).render(<ModalRoot />);
+
+  // The exercise-detail bundle is member-gated. Fetch it once Clerk reports a
+  // signed-in user — ExerciseModal needs PilatesExerciseDetail before it can open.
+  window.clerkReady.then(async (clerk) => {
+    if (!clerk.user || window.PilatesExerciseDetail) return;
+    try {
+      const token = clerk.session ? await clerk.session.getToken() : null;
+      const res = await fetch("/api/encyclopedia", {
+        headers: token ? { Authorization: "Bearer " + token } : {}
+      });
+      if (!res.ok) return;
+      const js = await res.text();
+      const s = document.createElement("script");
+      s.textContent = js;
+      document.body.appendChild(s);
+    } catch (_) {}
+  });
+</script>
+<script>
+  // Cross-page deep link from the member-menu: program.html#program-id=XXX
+  (function () {
+    const m = location.hash.match(/program-id=([^&]+)/);
+    if (!m) return;
+    const id = decodeURIComponent(m[1]);
+    // Give the program component time to mount + subscribe before firing.
+    function fire() {
+      window.dispatchEvent(new CustomEvent("pilates:load-program", { detail: id }));
+      history.replaceState(null, "", location.pathname);
+    }
+    if (document.readyState === "complete") setTimeout(fire, 200);
+    else window.addEventListener("load", () => setTimeout(fire, 200));
+  })();
+</script>
+</body>
+</html>

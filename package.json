@@ -1,0 +1,13 @@
+{
+  "name": "pilates-exe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "pilates.exe — a study of the moving body",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@clerk/backend": "^3.4.11"
+  }
+}

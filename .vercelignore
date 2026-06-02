@@ -1,0 +1,18 @@
+# Working material — copyrighted scans, not used by the live site.
+# Keep on local disk for reference; do not deploy.
+images/IMG_*.JPG
+images/IMG_*.jpg
+output/
+
+# OS junk
+.DS_Store
+**/.DS_Store
+
+# Editor scratch
+*.log
+*.tmp
+
+# Dependencies — Vercel installs fresh from package.json
+node_modules
+.env
+.env.local

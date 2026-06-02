@@ -1,0 +1,175 @@
+{
+  "concepts": [
+    {
+      "label": { "en": "// measurement", "th": "// การวัด" },
+      "name": { "en": "Cobb Angle", "th": "มุมคอบบ์ (Cobb angle)" },
+      "text": {
+        "en": "The angle between the two most-tilted vertebrae of a curve, measured from an x-ray. The clinical standard for severity grading.",
+        "th": "มุมระหว่างกระดูกสันหลังสองข้อที่เอียงมากที่สุด วัดจากภาพเอกซเรย์ เป็นมาตรฐานทางคลินิกที่ใช้ดูว่าหลังเราคดหนักแค่ไหนนะ"
+      }
+    },
+    {
+      "label": { "en": "// maturity", "th": "// การเติบโต" },
+      "name": { "en": "Risser Value", "th": "ค่าริสเซอร์ (Risser value)" },
+      "text": {
+        "en": "An x-ray index of pelvic-bone maturity (0–5). Used to predict how much further the spine will grow — and therefore the risk of curve progression.",
+        "th": "ดัชนีจากภาพเอกซเรย์ที่ดูว่ากระดูกเชิงกรานพัฒนาไปถึงไหนแล้ว (0–5) ใช้เดาว่ากระดูกจะโตอีกแค่ไหน และเสี่ยงคดเพิ่มมั้ย"
+      }
+    },
+    {
+      "label": { "en": "// classification", "th": "// การจำแนก" },
+      "name": { "en": "Lehnert-Schroth", "th": "Lehnert-Schroth (LS)" },
+      "text": {
+        "en": "Functional system that divides the body into counter-rotating blocks. 3C (single curve, 3 blocks) and 4C (double curve, 4 blocks) are the foundations of Schroth-informed programming.",
+        "th": "ระบบที่แบ่งร่างกายเป็นก้อนๆ ที่บิดสวนทางกัน — แบบ 3C (โค้งเดียว 3 ก้อน) และ 4C (โค้งคู่ 4 ก้อน) เป็นพื้นฐานของการจัดโปรแกรมแบบ Schroth เลยนะ"
+      }
+    }
+  ],
+  "patterns": [
+    {
+      "id": "3c",
+      "name": { "en": "Functional 3-Curve", "th": "รูปแบบ 3C (3 โค้ง)" },
+      "tag": { "en": "single thoracic major", "th": "ความโค้งหลักอยู่ที่อก" },
+      "chars": {
+        "en": "Three counter-rotating blocks: shoulders/neck, thorax, lumbar/pelvis. Main curve at the thoracic spine; the trunk shifts toward the thoracic convexity (parcel side); the hip protrudes on the thoracic concavity (weak side).",
+        "th": "ร่างกายแบ่งเป็น 3 ก้อนที่บิดสวนกัน: ไหล่/คอ, อก, และเอว/เชิงกราน ความโค้งหลักอยู่ที่ส่วนอก ลำตัวเอียงไปด้านนูนของอก (Parcel side) สะโพกก็จะยื่นไปด้านเว้า (Weak side) นะ"
+      },
+      "details": {
+        "en": ["3 blocks · counter-rotating", "Single thoracic curve dominant", "Trunk drifts to thoracic convex side", "Hip prominence on the concave side"],
+        "th": ["3 ก้อน · บิดสวนกัน", "โค้งเดียวที่อกเป็นหลัก", "ลำตัวเอียงไปด้านนูนของอก", "สะโพกยื่นด้านเว้า"]
+      }
+    },
+    {
+      "id": "4c",
+      "name": { "en": "Functional 4-Curve", "th": "รูปแบบ 4C (4 โค้ง)" },
+      "tag": { "en": "double major · thoracic + lumbar", "th": "โค้งคู่ · อก + เอว" },
+      "chars": {
+        "en": "Four blocks: the lumbar/pelvis block of the 3C splits into two — adding a lumbar curve that counter-rotates the pelvic block. Often a double-major presentation with structural curves at both thoracic and lumbar levels.",
+        "th": "แบ่งเป็น 4 ก้อน: เอว/เชิงกรานของแบบ 3C ถูกแบ่งเป็นสองส่วน มีโค้งที่เอวเพิ่มมาบิดสวนกับเชิงกรานอีกที มักเป็นแบบ Double major ที่โค้งทั้งอกและเอวเลย"
+      },
+      "details": {
+        "en": ["4 blocks · counter-rotating", "Double-major: thoracic + lumbar", "Pelvis counter-rotates the lumbar block", "More complex 3D distortion than 3C"],
+        "th": ["4 ก้อน · บิดสวนกัน", "Double major: อก + เอว", "เชิงกรานบิดสวนกับเอว", "บิดสามมิติซับซ้อนกว่า 3C"]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "num": "01",
+      "title": { "en": "Traction & Active Lengthening", "th": "ยืดและสร้างความยาว" },
+      "tag": { "en": "decompress before you strengthen", "th": "ลดแรงกดทับก่อนเสริมความแข็งแรง" },
+      "text": {
+        "en": "Before any strengthening work, the spine must be unloaded from gravity and self-compression. The student then learns active lengthening — generating tension against gravity, imagining the ribs floating up away from the pelvis.",
+        "th": "ก่อนเสริมความแข็งแรง ต้องปลดล็อกกระดูกสันหลังจากแรงโน้มถ่วงและการกดทับก่อนนะ จากนั้นเรียนรู้การยืดเหยียดแบบแอคทีฟ — เกร็งสู้แรงโน้มถ่วง ลองนึกภาพยกซี่โครงให้ลอยออกห่างจากเชิงกรานเลยล่ะ"
+      },
+      "ex": {
+        "en": [
+          "Double Arm Hang · Reformer (stand, push the footbar with a flat back)",
+          "Tower Bar Hang · drop into the suspension and let the spine lengthen",
+          { "text": "Cadillac Hanging · Spread Eagle (decompression)", "exId": "C.08" }
+        ],
+        "th": [
+          "Double Arm Hang · Reformer (ยืนหันหลังดัน Footbar ให้หลังตรงที่สุด)",
+          "Tower Bar Hang · โหนบาร์ด้านบนของ Tower แล้วย่อตัวทิ้งน้ำหนัก",
+          { "text": "Cadillac · ห้อยตัวแบบ Spread Eagle (ลดแรงกดทับ)", "exId": "C.08" }
+        ]
+      }
+    },
+    {
+      "num": "02",
+      "title": { "en": "Rotatory Breathing", "th": "ฝึกหายใจเพื่อลดการบิดหมุน" },
+      "tag": { "en": "Schroth signature · concave-side expansion", "th": "ของ Schroth โดยเฉพาะ · ขยายปอดฝั่งเว้า" },
+      "text": {
+        "en": "Scoliosis compresses the lung on the concave side. Directing the breath into the lateral and posterior aspect of the concave ribs re-opens the cavity, then exhale holds the new rib position while the inner unit tightens.",
+        "th": "คนหลังคดมักมีปอดฝั่งเว้าถูกซี่โครงกดทับนะ ลองส่งลมหายใจไปด้านข้างและด้านหลังของซี่โครงฝั่งเว้า ช่องอกจะขยายออกเลย แล้วตอนหายใจออกก็คงรูปซี่โครงไว้พร้อมเกร็งแกนกลางลำตัวค่ะ"
+      },
+      "ex": {
+        "en": [
+          "Posterior Lateral One-Lung Breathing · seated or supine",
+          "Inhale slow → into the back-and-side of the concave ribs",
+          "Exhale → hold the new rib position · engage TVA"
+        ],
+        "th": [
+          "Posterior Lateral One-Lung Breathing · ในท่านั่งหรือนอนหงาย",
+          "หายใจเข้าช้าๆ → ไปด้านข้างและด้านหลังของซี่โครงฝั่งเว้า",
+          "หายใจออก → คงรูปซี่โครงที่ขยาย · เกร็งแกนกลาง"
+        ]
+      }
+    },
+    {
+      "num": "03",
+      "title": { "en": "Spinal Mobility", "th": "เพิ่มความยืดหยุ่นให้กระดูกสันหลัง" },
+      "tag": { "en": "soften the stiffness around the curve", "th": "คลายความแข็งเกร็งรอบโค้ง" },
+      "text": {
+        "en": "A scoliotic spine loses segmental mobility and becomes rigid. Restoring articulation is a prerequisite to corrective strengthening — when the spine can move, the surrounding muscles can release.",
+        "th": "หลังที่คดมักจะแข็งเกร็งและขยับทีละข้อได้ลำบาก เราต้องฟื้นการเคลื่อนไหวให้ก่อนถึงจะเสริมความแข็งแรงต่อได้ — พอกระดูกขยับได้ลื่นๆ กล้ามเนื้อรอบๆ ก็จะคลายตามไปด้วยเลย"
+      },
+      "ex": {
+        "en": [
+          "Mat · Cat / Cow · Pelvic Clock — articulation drills",
+          { "text": "Mat · The Roll Up", "exId": "M.02" },
+          { "text": "Mat · Shoulder Bridge", "exId": "M.20" },
+          { "text": "Reformer · Short Spine Massage", "exId": "R.47" },
+          { "text": "Cadillac · Roll Down with Roll Back Bar", "exId": "C.01" },
+          "Thoracic Roller Release (avoid if osteoporotic)"
+        ],
+        "th": [
+          "เสื่อ · Cat / Cow · Pelvic Clock — ฝึกขยับกระดูกสันหลังทีละข้อ",
+          { "text": "เสื่อ · Roll Up", "exId": "M.02" },
+          { "text": "เสื่อ · Shoulder Bridge", "exId": "M.20" },
+          { "text": "Reformer · Short Spine Massage", "exId": "R.47" },
+          { "text": "Cadillac · Roll Down with Roll Back Bar", "exId": "C.01" },
+          "Thoracic Roller Release (ห้ามใช้ในผู้ป่วยกระดูกพรุน)"
+        ]
+      }
+    },
+    {
+      "num": "04",
+      "title": { "en": "Side Shift & Side Bend", "th": "เลื่อนตัวและเอียงด้านข้าง" },
+      "tag": { "en": "open the concavity · temporarily reduce Cobb", "th": "เปิดด้านเว้า · ลดมุม Cobb ชั่วคราว" },
+      "text": {
+        "en": "Opening the concave curve is the mechanism that temporarily reduces the Cobb angle. Side-bend opens it via length; side-shift opens it via lateral translation — the rib cage moves toward the concave side, typewriter-style.",
+        "th": "การเปิดส่วนโค้งที่เว้าออกคือกลไกสำคัญที่ช่วยลดมุม Cobb ลงได้ชั่วคราวนะ Side-bend เปิดด้วยการยืด · ส่วน Side-shift เปิดด้วยการเลื่อนซี่โครงไปทางด้านเว้าตรงๆ เหมือนเครื่องพิมพ์ดีดเลย"
+      },
+      "ex": {
+        "en": [
+          { "text": "Reformer · Mermaid (concave side facing up)", "exId": "R.49" },
+          { "text": "Mat · Mermaid", "exId": "M.35" },
+          "Side Shift · Prone Hip Extension · Bird Dog · Side-lying leg lifts",
+          "Pad under the convex side to physically translate the rib cage"
+        ],
+        "th": [
+          { "text": "Reformer · Mermaid (ด้านเว้าหงายขึ้น)", "exId": "R.49" },
+          { "text": "เสื่อ · Mermaid", "exId": "M.35" },
+          "Side Shift · Prone Hip Extension · Bird Dog · Side-lying leg lifts",
+          "ใช้แผ่นรองหนุนด้านที่กระดูกนูนเพื่อดันโครงซี่โครงให้ตรง"
+        ]
+      }
+    },
+    {
+      "num": "05",
+      "title": { "en": "Targeted Muscle Balance", "th": "ปรับสมดุลกล้ามเนื้อเฉพาะจุด" },
+      "tag": { "en": "asymmetric strengthening · asymmetric release", "th": "เสริมแรงและคลายแบบไม่สมมาตร" },
+      "text": {
+        "en": "Asymmetric protocols are the rule. Stretch tight hip flexors on the lumbar-convex side; strengthen the back muscles on the concave side and release them on the convex. Single-arm work isolates the side that needs the work.",
+        "th": "โปรแกรมต้องไม่สมมาตรนะ · ยืดกล้ามเนื้องอสะโพกฝั่งที่ความโค้งเอวอยู่ · เสริมแรงให้กล้ามเนื้อหลังฝั่งเว้า และคลายฝั่งนูน · ใช้ท่าดึงแขนข้างเดียวเพื่อเจาะจงฝั่งที่ต้องการได้เลย"
+      },
+      "ex": {
+        "en": [
+          { "text": "Reformer · Thigh Stretch (psoas length)", "exId": "R.37" },
+          { "text": "Reformer · Pulling Straps · lightest spring · single-arm", "exId": "R.15" },
+          "Starfish on the Chair · Side-lying One-Leg Footwork",
+          "Cadillac · One Arm Pull-down (concave side)",
+          "Strengthen the concave-side back · release the convex side"
+        ],
+        "th": [
+          { "text": "Reformer · Thigh Stretch (ยืด Psoas)", "exId": "R.37" },
+          { "text": "Reformer · Pulling Straps · สปริงเบาที่สุด · ทำทีละข้าง", "exId": "R.15" },
+          "Starfish on the Chair · Side-lying One-Leg Footwork",
+          "Cadillac · One Arm Pull-down (ดึงฝั่งเว้า)",
+          "เสริมความแข็งแรงด้านเว้า · คลายด้านนูน"
+        ]
+      }
+    }
+  ]
+}

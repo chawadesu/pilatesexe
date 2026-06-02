@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Exercise Encyclopedia — pilates.exe</title>
+<meta name="description" content="The classical Pilates canon — 112 exercises across mat, reformer, Cadillac and chair, fully indexed and prescribed." />
+<link rel="canonical" href="https://pilatesexe.vercel.app/encyclopedia.html" />
+<meta name="robots" content="index,follow" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="pilates.exe" />
+<meta property="og:title" content="Exercise Encyclopedia — pilates.exe" />
+<meta property="og:description" content="112 classical exercises · cues, modifications, reference video. Member-gated." />
+<meta property="og:url" content="https://pilatesexe.vercel.app/encyclopedia.html" />
+<meta property="og:image" content="https://pilatesexe.vercel.app/images/hero-cadillac.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<meta name="theme-color" content="#8b0000" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=Bai+Jamjuree:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="shared/site.css" />
+<link rel="stylesheet" href="shared/encyclopedia.css" />
+<script
+  async
+  crossorigin="anonymous"
+  data-clerk-publishable-key="pk_test_c3Rhci1mb3dsLTk4LmNsZXJrLmFjY291bnRzLmRldiQ"
+  src="https://cdn.jsdelivr.net/npm/@clerk/clerk-js@5/dist/clerk.browser.js"
+></script>
+</head>
+<body data-page="encyclopedia">
+
+<main>
+<section id="encyclopedia" class="encyclopedia-section pad" style="padding-top:clamp(96px,14vh,160px);">
+  <div class="section-head reveal">
+    <div class="num" data-i18n="enc.num">§ 04</div>
+    <div class="title"><span data-i18n="enc.title.a">Exercise</span> <em data-i18n="enc.title.b">encyclopedia</em></div>
+    <div class="meta" data-i18n="enc.meta">classical canon · 4 apparatus</div>
+  </div>
+  <div id="encyclopedia-root" class="reveal"></div>
+</section>
+</main>
+
+<script src="shared/i18n.js"></script>
+<script src="shared/site-chrome.js"></script>
+<script src="shared/anatomy.js"></script>
+<script src="shared/anatomy-body.js"></script>
+<script src="shared/anatomy-stott.js"></script>
+<script src="shared/exercise-svg.js"></script>
+<script src="shared/exercise-videos.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="shared/anatomy-component.jsx"></script>
+<script type="text/babel">
+  // Modal portal — opens exercise detail on click.
+  const modalDiv = document.createElement("div");
+  modalDiv.id = "modal-root";
+  document.body.appendChild(modalDiv);
+  ReactDOM.createRoot(modalDiv).render(<ModalRoot />);
+
+  const tt = (key, vars) => window.PilatesI18n?.t(key, vars) || key;
+
+  async function gatedFetch(path) {
+    const clerk = await window.clerkReady;
+    const token = clerk.session ? await clerk.session.getToken() : null;
+    const res = await fetch("/api/" + path, {
+      headers: token ? { Authorization: "Bearer " + token } : {}
+    });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return res;
+  }
+
+  function LockGate({ title }) {
+    return (
+      <div className="lock-gate">
+        <div className="lock-gate-mark">🔒</div>
+        <div className="lock-gate-eyebrow mono">{tt("lock.eyebrow")}</div>
+        <h3 className="lock-gate-title serif">{tt(title)} {tt("lock.reserved")}</h3>
+        <p className="lock-gate-text">{tt("lock.text")}</p>
+        <div className="lock-gate-cta">
+          <button className="lock-gate-btn solid" onClick={() => window.openAuth("signup")}>{tt("lock.create")}</button>
+          <button className="lock-gate-btn" onClick={() => window.openAuth("signin")}>{tt("nav.signin")}</button>
+        </div>
+      </div>
+    );
+  }
+  function LockLoading() {
+    return <div className="lock-gate"><div className="lock-gate-eyebrow mono">{tt("lock.unlocking")}</div></div>;
+  }
+  function LockError({ onRetry }) {
+    return (
+      <div className="lock-gate">
+        <div className="lock-gate-eyebrow mono">{tt("lock.error")}</div>
+        <p className="lock-gate-text">{tt("lock.errortext")}</p>
+        <div className="lock-gate-cta"><button className="lock-gate-btn solid" onClick={onRetry}>{tt("lock.retry")}</button></div>
+      </div>
+    );
+  }
+
+  const root = ReactDOM.createRoot(document.getElementById("encyclopedia-root"));
+  async function evaluate() {
+    const clerk = await window.clerkReady;
+    if (!clerk.user) { root.render(<LockGate title="lock.title.encyclopedia" />); return; }
+    root.render(<LockLoading />);
+    try {
+      const res = await gatedFetch("encyclopedia");
+      const js = await res.text();
+      if (!window.PilatesExerciseDetail) {
+        const s = document.createElement("script");
+        s.textContent = js;
+        document.body.appendChild(s);
+      }
+      root.render(<ExerciseEncyclopedia />);
+    } catch (e) {
+      root.render(<LockError onRetry={evaluate} />);
+    }
+  }
+  evaluate();
+  window.addEventListener("pilates:auth", evaluate);
+</script>
+</body>
+</html>

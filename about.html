@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About · Chao — pilates.exe</title>
+<meta name="description" content="Chao — certified yoga teacher, yoga therapist and Pilates instructor in training. The instructor behind pilates.exe, a knowledge platform for Pilates instructors." />
+<link rel="canonical" href="https://pilatesexe.vercel.app/about.html" />
+<meta name="robots" content="index,follow" />
+<meta property="og:type" content="profile" />
+<meta property="og:site_name" content="pilates.exe" />
+<meta property="og:title" content="About · Chao — pilates.exe" />
+<meta property="og:description" content="Chao — certified yoga teacher, yoga therapist and Pilates instructor in training. The instructor behind pilates.exe." />
+<meta property="og:url" content="https://pilatesexe.vercel.app/about.html" />
+<meta property="og:image" content="https://pilatesexe.vercel.app/images/hero-cadillac.jpg" />
+<meta property="og:image:secure_url" content="https://pilatesexe.vercel.app/images/hero-cadillac.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="2304" />
+<meta property="og:image:height" content="1728" />
+<meta property="og:image:alt" content="Pilates Cadillac practice — pilates.exe" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="About · Chao — pilates.exe" />
+<meta name="twitter:description" content="The instructor behind pilates.exe — a knowledge platform for Pilates instructors." />
+<meta name="twitter:image" content="https://pilatesexe.vercel.app/images/hero-cadillac.jpg" />
+<meta name="twitter:image:alt" content="Pilates Cadillac practice — pilates.exe" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="alternate icon" href="favicon.svg" />
+<link rel="mask-icon" href="favicon.svg" color="#8b0000" />
+<meta name="theme-color" content="#8b0000" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=Bai+Jamjuree:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#f5f3ee; --paper:#fbfaf6; --paper-2:#ffffff; --paper-3:#f0ede5;
+  --ink:#0f0f10; --ink-2:#4a4844; --ink-3:#80807a; --ink-4:#b6b3ab;
+  --rule:#0f0f1018; --rule-2:#0f0f100c;
+  --accent:#b8341c; --accent-2:#d97757; --accent-soft:#b8341c12; --accent-bg:#b8341c08;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5;overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0;}
+img{display:block;max-width:100%;}
+.mono{font-family:"IBM Plex Mono",monospace;}
+.pad{padding:0 clamp(20px,5vw,72px);}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1);}
+.reveal.in{opacity:1;transform:translateY(0);}
+.reveal.delay-1{transition-delay:.1s;}
+.reveal.delay-2{transition-delay:.2s;}
+
+/* ══════════ NAV ══════════ */
+nav.top{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  background:rgba(245,243,238,.88);border-bottom:1px solid var(--rule);
+  backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);
+  transition:background .3s;
+}
+nav.top.scrolled{background:rgba(245,243,238,.98);}
+.top-inner{
+  display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;
+  padding:14px clamp(20px,5vw,72px);
+  font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.04em;
+}
+.brand{display:flex;gap:10px;align-items:center;font-weight:500;letter-spacing:.06em;}
+.brand .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 2.4s ease-in-out infinite;}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1;}50%{transform:scale(1.45);opacity:.45;}}
+.brand .ext{color:var(--accent);font-style:italic;font-family:"Newsreader",serif;}
+.top-links{display:flex;gap:24px;color:var(--ink-2);justify-self:center;}
+.top-links a{padding:4px 0;border-bottom:1px solid transparent;transition:color .15s,border-color .15s;}
+.top-links a:hover{color:var(--ink);border-bottom-color:var(--accent);}
+.top-links a.active{color:var(--ink);border-bottom-color:var(--accent);}
+.top-cta{justify-self:end;display:flex;gap:13px;align-items:center;}
+.nav-signin{position:relative;color:var(--ink-2);letter-spacing:.06em;padding:5px 2px;transition:color .2s;font-family:"IBM Plex Mono",monospace;font-size:12px;}
+.nav-signin::after{content:"";position:absolute;left:0;right:100%;bottom:1px;height:1px;background:var(--accent);transition:right .3s cubic-bezier(.2,.7,.3,1);}
+.nav-signin:hover{color:var(--ink);}
+.nav-signin:hover::after{right:0;}
+.btn-pill{font-family:"IBM Plex Mono",monospace;font-size:12px;padding:10px 20px;border:1px solid var(--ink);border-radius:999px;letter-spacing:.06em;white-space:nowrap;line-height:1;transition:background .25s,color .25s,box-shadow .25s,transform .18s;}
+.btn-pill.solid{background:var(--ink);color:var(--paper);box-shadow:0 6px 16px -9px rgba(15,15,16,.55);}
+.btn-pill.solid:hover{background:var(--accent);border-color:var(--accent);box-shadow:0 9px 22px -8px rgba(184,52,28,.5);transform:translateY(-1.5px);}
+
+/* Signed-in nav state */
+.top-cta a.mono{white-space:nowrap;max-width:170px;overflow:hidden;text-overflow:ellipsis;display:inline-block;vertical-align:middle;}
+.nav-avatar{width:30px;height:30px;border-radius:50%;object-fit:cover;display:block;border:1px solid var(--rule);box-shadow:0 2px 8px -3px rgba(15,15,16,.4);transition:border-color .2s,transform .15s,box-shadow .2s;}
+.top-cta a.mono:hover .nav-avatar{border-color:var(--accent);transform:scale(1.06);box-shadow:0 4px 12px -3px rgba(184,52,28,.45);}
+html[data-auth="in"] nav.top a.btn-pill.solid,
+html[data-auth="in"] .drawer .d-cta a.btn-primary{display:none !important;}
+
+/* Member dropdown menu */
+.member-menu-overlay{display:none;position:fixed;inset:0;z-index:300;}
+.member-menu-overlay.open{display:block;}
+.member-menu{
+  position:fixed;z-index:301;width:262px;max-width:calc(100vw - 24px);
+  background:var(--paper);border:1px solid var(--ink);
+  box-shadow:0 20px 52px -14px rgba(15,15,16,.34);
+  opacity:0;transform:translateY(-6px);pointer-events:none;
+  transition:opacity .16s ease,transform .16s ease;
+}
+.member-menu.open{opacity:1;transform:translateY(0);pointer-events:auto;}
+.member-menu-id{padding:16px 18px 14px;border-bottom:1px solid var(--rule);}
+.member-menu-id .nm{font-family:"Newsreader",serif;font-size:20px;letter-spacing:-.01em;line-height:1.15;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.member-menu-id .em{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-3);
+  letter-spacing:.02em;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.member-menu-eyebrow{
+  font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--ink-3);padding:13px 18px 5px;}
+.member-menu a,.member-menu button{
+  display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;
+  padding:10px 18px;font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:13.5px;
+  color:var(--ink-2);text-align:left;transition:background .12s,color .12s;}
+.member-menu a:hover,.member-menu button:hover{background:var(--accent-bg);color:var(--ink);}
+.member-menu a .arr{font-family:"IBM Plex Mono",monospace;color:var(--ink-4);}
+.member-menu a:hover .arr{color:var(--accent);}
+.member-menu-sep{height:1px;background:var(--rule);margin:6px 0;}
+.member-menu button .arr{font-family:"IBM Plex Mono",monospace;color:var(--ink-4);}
+.member-menu button:hover .arr{color:var(--accent);}
+.member-menu-prog span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.member-menu-empty{padding:2px 18px 9px;font-family:"IBM Plex Mono",monospace;
+  font-size:11px;letter-spacing:.03em;color:var(--ink-4);}
+.member-menu .signout{
+  border-top:1px solid var(--rule);margin-top:4px;color:var(--accent);
+  font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.05em;
+  text-transform:uppercase;padding:13px 18px;}
+.member-menu .signout:hover{background:var(--accent);color:var(--paper);}
+
+.ham{display:none;flex-direction:column;gap:5px;padding:6px;cursor:pointer;z-index:210;}
+.ham span{display:block;width:22px;height:1.5px;background:var(--ink);transition:transform .3s,opacity .3s;}
+.ham.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+.ham.open span:nth-child(2){opacity:0;}
+.ham.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+.drawer{
+  display:none;position:fixed;top:0;right:0;bottom:0;width:min(85vw,320px);
+  background:var(--paper);border-left:1px solid var(--rule);
+  z-index:205;padding:80px 32px 40px;flex-direction:column;
+  transform:translateX(100%);transition:transform .4s cubic-bezier(.2,.7,.3,1);
+}
+.drawer.open{transform:translateX(0);}
+.drawer a{display:block;padding:16px 0;border-bottom:1px solid var(--rule-2);
+  font-family:"Newsreader",serif;font-size:26px;letter-spacing:-.01em;transition:color .15s,padding-left .15s;}
+.drawer a:hover{color:var(--accent);padding-left:8px;}
+.drawer-overlay{display:none;position:fixed;inset:0;background:rgba(15,15,16,.35);z-index:204;backdrop-filter:blur(4px);}
+.drawer-overlay.open{display:block;}
+@media(max-width:900px){
+  .top-inner{grid-template-columns:1fr auto;}
+  .top-links{display:none;}
+  .top-cta .btn-pill:first-of-type{display:none;}
+  .ham{display:flex;}
+  .drawer{display:flex;}
+}
+
+/* ══════════ ABOUT HERO ══════════ */
+.about-hero{padding:140px clamp(20px,5vw,72px) clamp(56px,7vh,96px);border-bottom:1px solid var(--ink);}
+.about-hero-inner{display:grid;grid-template-columns:1fr auto;gap:clamp(28px,5vw,72px);align-items:center;}
+@media(max-width:760px){.about-hero-inner{grid-template-columns:1fr;}}
+.about-portrait{
+  width:clamp(160px,18vw,240px);aspect-ratio:1;border-radius:50%;overflow:hidden;
+  background:var(--paper-3);justify-self:center;
+  box-shadow:0 0 0 6px var(--bg),0 0 0 7px var(--accent),0 22px 46px -22px rgba(15,15,16,.42);
+}
+.about-portrait img{
+  width:100%;height:100%;object-fit:cover;
+  transform:scale(1.45);transform-origin:61% 47%;
+}
+@media(max-width:760px){.about-portrait{width:min(56vw,240px);justify-self:start;margin-top:10px;}}
+.eyebrow{
+  font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--ink-2);display:flex;gap:14px;align-items:center;margin-bottom:clamp(20px,3vw,36px);
+}
+.eyebrow::before{content:"";width:36px;height:1px;background:var(--accent);}
+h1.about-name{
+  font-family:"Newsreader",serif;font-weight:400;
+  font-size:clamp(46px,8vw,108px);line-height:.92;letter-spacing:-.035em;
+  margin-bottom:22px;text-wrap:balance;
+}
+h1.about-name .it{font-family:"Instrument Serif",serif;font-style:italic;color:var(--accent);}
+h1.about-name .about-nick{font-family:"Newsreader",serif;font-style:normal;color:var(--ink-3);
+  font-size:.4em;letter-spacing:-.01em;}
+.about-roles{
+  font-family:"Newsreader",serif;font-size:clamp(18px,2vw,26px);
+  color:var(--ink-2);line-height:1.4;margin-bottom:26px;
+}
+.about-roles em{font-family:"Instrument Serif",serif;font-style:italic;color:var(--accent);}
+.contact-chips{display:flex;gap:10px;flex-wrap:wrap;}
+.chip{
+  font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.06em;
+  padding:8px 14px;border:1px solid var(--rule);border-radius:999px;
+  color:var(--ink-2);display:inline-flex;gap:8px;align-items:center;transition:border-color .2s,color .2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--ink);}
+.chip .k{color:var(--accent);}
+
+/* ══════════ SECTIONS ══════════ */
+section.blk{padding-block:clamp(56px,8vh,104px);}
+section.blk.alt{background:var(--paper);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);}
+.section-head{
+  display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:baseline;
+  padding-bottom:18px;border-bottom:1px solid var(--ink);margin-bottom:clamp(28px,4vh,48px);
+}
+.section-head .num{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);}
+.section-head .title{font-family:"Newsreader",serif;font-size:clamp(30px,4.5vw,58px);line-height:1;letter-spacing:-.03em;}
+.section-head .title em{font-family:"Instrument Serif",serif;font-style:italic;color:var(--accent);}
+
+.summary-text{
+  font-family:"Newsreader",serif;font-size:clamp(21px,2.5vw,34px);
+  line-height:1.34;letter-spacing:-.01em;max-width:30ch;text-wrap:pretty;
+}
+.summary-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(28px,5vw,72px);align-items:start;}
+@media(max-width:760px){.summary-grid{grid-template-columns:1fr;}}
+.summary-text em{font-style:italic;color:var(--accent);}
+.summary-body{max-width:60ch;display:flex;flex-direction:column;gap:18px;}
+.summary-body p{font-family:"Newsreader",serif;font-size:clamp(18px,2vw,24px);
+  line-height:1.6;color:var(--ink-2);text-wrap:pretty;}
+.summary-body em{font-style:italic;color:var(--accent);}
+.about-logic-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;}
+.about-logic-list li{font-family:"Newsreader",serif;font-size:clamp(17px,1.8vw,22px);
+  line-height:1.55;color:var(--ink-2);padding-left:1.2em;}
+.about-logic-key{font-family:"IBM Plex Mono",monospace;font-size:.85em;
+  letter-spacing:.04em;color:var(--accent);font-style:normal;}
+.summary-layout{display:grid;grid-template-columns:1.55fr 1fr;
+  gap:clamp(28px,5vw,60px);align-items:start;}
+@media(max-width:860px){.summary-layout{grid-template-columns:1fr;gap:38px;}}
+.vision-board{
+  display:grid;grid-template-columns:repeat(6,1fr);
+  gap:12px;padding:6px 8px;
+}
+.vb-photo:nth-child(1),.vb-photo:nth-child(2){grid-column:span 3;}
+.vb-photo:nth-child(3),.vb-photo:nth-child(4),.vb-photo:nth-child(5){grid-column:span 2;}
+@media(max-width:620px){
+  .vision-board{grid-template-columns:repeat(2,1fr);}
+  .vb-photo:nth-child(1),.vb-photo:nth-child(2),
+  .vb-photo:nth-child(3),.vb-photo:nth-child(4),.vb-photo:nth-child(5){grid-column:span 1;}
+}
+@media(max-width:380px){.vision-board{grid-template-columns:1fr;}}
+.vb-photo{margin:0;background:var(--paper-2);
+  padding:7px 7px 8px;border:1px solid var(--rule);
+  box-shadow:0 14px 30px -16px rgba(15,15,16,.5);
+  transition:transform .25s cubic-bezier(.2,.7,.3,1),box-shadow .25s;}
+.vb-photo img{width:100%;display:block;}
+.vb-cap{font-family:"IBM Plex Mono",monospace;font-size:9px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-3);padding:7px 2px 1px;}
+.vb-photo:nth-child(1){transform:rotate(-3deg);}
+.vb-photo:nth-child(2){transform:rotate(2.4deg);}
+.vb-photo:nth-child(3){transform:rotate(1.8deg);}
+.vb-photo:nth-child(4){transform:rotate(-2.6deg);}
+.vb-photo:nth-child(5){transform:rotate(2.2deg);}
+.vb-photo:hover{transform:rotate(0deg) scale(1.04);
+  box-shadow:0 22px 40px -14px rgba(15,15,16,.55);position:relative;z-index:3;}
+.summary-aside{display:flex;flex-direction:column;}
+.summary-aside .stat{padding:16px 0;border-top:1px solid var(--rule);}
+.summary-aside .stat:first-child{border-top:0;padding-top:0;}
+.summary-aside .stat .v{font-family:"Newsreader",serif;font-size:clamp(30px,3.4vw,44px);line-height:1;letter-spacing:-.025em;margin-bottom:5px;}
+.summary-aside .stat .v em{font-family:"Instrument Serif",serif;font-style:italic;color:var(--accent);}
+.summary-aside .stat .k{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);}
+
+/* timeline */
+.entry{
+  display:grid;grid-template-columns:170px 1fr;gap:clamp(16px,3vw,48px);
+  padding:28px 0;border-top:1px solid var(--rule);
+}
+.entry:first-of-type{border-top:0;padding-top:0;}
+@media(max-width:680px){.entry{grid-template-columns:1fr;gap:10px;}}
+.entry .when{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;color:var(--accent);padding-top:5px;}
+.entry h3{font-family:"Newsreader",serif;font-weight:500;font-size:clamp(22px,2.6vw,30px);line-height:1.12;letter-spacing:-.01em;}
+.entry .org{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.04em;color:var(--ink-3);margin-top:4px;margin-bottom:14px;}
+.entry ul{list-style:none;display:flex;flex-direction:column;gap:9px;}
+.entry li{position:relative;padding-left:20px;font-size:14.5px;line-height:1.55;color:var(--ink-2);}
+.entry li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--accent);}
+.entry li strong{color:var(--ink);font-weight:600;}
+
+/* two-up grid */
+.two-up{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(32px,5vw,80px);align-items:start;}
+@media(max-width:880px){.two-up{grid-template-columns:1fr;gap:48px;}}
+.minihead{
+  font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);padding-bottom:14px;border-bottom:1px solid var(--ink);margin-bottom:22px;
+}
+
+/* languages */
+.lang-list{display:flex;flex-direction:column;}
+.lang-row{
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  padding:14px 0;border-top:1px solid var(--rule);
+}
+.lang-row:first-child{border-top:0;padding-top:0;}
+.lang-row .name{font-family:"Newsreader",serif;font-size:21px;}
+.lang-row .level{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.06em;color:var(--ink-3);}
+
+/* certifications */
+.cert-list{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);}
+@media(max-width:560px){.cert-list{grid-template-columns:1fr;}}
+.cert{background:var(--paper-2);padding:22px;transition:background .2s;}
+.cert:hover{background:var(--accent-bg);}
+.cert .yr{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.12em;color:var(--accent);margin-bottom:8px;}
+.cert h4{font-family:"Newsreader",serif;font-weight:500;font-size:18px;line-height:1.2;letter-spacing:-.01em;margin-bottom:6px;}
+.cert p{font-size:13px;line-height:1.5;color:var(--ink-2);}
+
+/* coffee support block */
+.coffee-support{display:grid;grid-template-columns:1fr auto;gap:clamp(22px,3.5vw,44px);align-items:center;padding:clamp(20px,2.6vw,34px);background:var(--paper-2);color:var(--ink);border:1px solid var(--rule);margin:0 clamp(20px,5vw,72px) 0;}
+@media(max-width:780px){.coffee-support{grid-template-columns:1fr;text-align:center;}}
+.coffee-head{font-family:"Newsreader",serif;font-size:clamp(21px,2.4vw,30px);line-height:1.06;letter-spacing:-.02em;margin-bottom:10px;}
+.coffee-text p{font-family:"Newsreader",serif;font-size:clamp(14px,1.2vw,16px);line-height:1.5;color:var(--ink-2);max-width:46ch;margin-bottom:12px;}
+@media(max-width:780px){.coffee-text p{margin-inline:auto;}}
+.coffee-meta{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);}
+.coffee-qr{justify-self:end;background:var(--paper);padding:8px;border-radius:11px;border:1px solid var(--rule);box-shadow:0 16px 34px -20px rgba(15,15,16,.4);}
+@media(max-width:780px){.coffee-qr{justify-self:center;}}
+.coffee-qr img{width:clamp(132px,15vw,164px);height:auto;display:block;border-radius:7px;}
+
+/* footer */
+footer.colophon{
+  padding:18px clamp(20px,5vw,72px);border-top:1px solid var(--rule);
+  display:flex;justify-content:space-between;align-items:center;
+  font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--ink-3);
+  letter-spacing:.04em;flex-wrap:wrap;gap:10px;
+}
+footer.colophon a{color:var(--ink-2);}
+footer.colophon a:hover{color:var(--accent);}
+
+/* ══════════ LANGUAGE TOGGLE ══════════ */
+.lang-toggle{display:inline-flex;align-items:center;gap:2px;padding:2px;border:1px solid var(--rule);border-radius:999px;background:var(--paper-3);font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;}
+.lang-toggle button{padding:5px 10px;background:transparent;color:var(--ink-3);border:0;border-radius:999px;cursor:pointer;transition:background .2s,color .2s;}
+.lang-toggle button:hover{color:var(--ink);}
+.lang-toggle button[data-active="true"]{background:var(--ink);color:var(--paper);}
+.drawer .lang-toggle{margin-top:14px;align-self:flex-start;}
+
+/* Thai language overrides — Google Fonts for proper Thai script rendering */
+html[data-lang="th"] body{
+  font-family:"Bai Jamjuree","IBM Plex Sans Thai","IBM Plex Sans",system-ui,sans-serif;
+  line-height:1.6;
+}
+html[data-lang="th"] .mono,
+html[data-lang="th"] [class*="mono"]{font-family:"IBM Plex Sans Thai","IBM Plex Mono",monospace;letter-spacing:.04em;}
+html[data-lang="th"] h1,html[data-lang="th"] h2,html[data-lang="th"] h3,
+html[data-lang="th"] h4,html[data-lang="th"] h5{
+  font-family:"Noto Serif Thai","Newsreader",serif;letter-spacing:-.01em;
+}
+html[data-lang="th"] em,
+html[data-lang="th"] i{
+  font-family:"Bai Jamjuree","Instrument Serif",serif;font-style:italic;
+}
+html[data-lang="th"] .brand .ext{font-family:"Noto Serif Thai","Newsreader",serif;}
+/* Tighten huge display sizes for Thai (Thai glyphs are taller) */
+html[data-lang="th"] h1.about-name{font-size:clamp(38px,6vw,82px);line-height:1.06;}
+html[data-lang="th"] .section-head .title{font-size:clamp(26px,3.6vw,46px);line-height:1.12;}
+html[data-lang="th"] .about-roles{line-height:1.55;}
+</style>
+<!-- Clerk authentication (ClerkJS, hot-loaded — publishable key is safe to be public). -->
+<script
+  async
+  crossorigin="anonymous"
+  data-clerk-publishable-key="pk_test_c3Rhci1mb3dsLTk4LmNsZXJrLmFjY291bnRzLmRldiQ"
+  src="https://cdn.jsdelivr.net/npm/@clerk/clerk-js@5/dist/clerk.browser.js"
+></script>
+</head>
+<body>
+
+<!-- DRAWER -->
+<div class="drawer-overlay" id="drawerOverlay" onclick="closeDrawer()"></div>
+<div class="drawer" id="drawer">
+  <a href="method.html" onclick="closeDrawer()" data-i18n="nav.method">Method</a>
+  <a href="anatomy.html" onclick="closeDrawer()" data-i18n="nav.anatomy">Anatomy</a>
+  <a href="posture.html" onclick="closeDrawer()" data-i18n="nav.posture">Posture</a>
+  <a href="encyclopedia.html" onclick="closeDrawer()" data-i18n="nav.encyclopedia">Encyclopedia</a>
+  <a href="scoliosis.html" onclick="closeDrawer()" data-i18n="nav.scoliosis">Scoliosis</a>
+  <a href="program.html" onclick="closeDrawer()" data-i18n="nav.program">Program</a>
+  <a href="quiz.html" onclick="closeDrawer()" data-i18n="nav.quiz">Quiz</a>
+  <a href="about.html" onclick="closeDrawer()" data-i18n="nav.about">About</a>
+  <div class="lang-toggle" role="group" aria-label="Language">
+    <button data-lang-btn="en" onclick="window.PilatesI18n.setLang('en')">EN</button>
+    <button data-lang-btn="th" onclick="window.PilatesI18n.setLang('th')">TH</button>
+  </div>
+  <div class="d-cta">
+    <a href="#" class="mono" style="font-size:12px;letter-spacing:.06em;color:var(--ink-2);padding:0;" data-i18n="nav.signin">Sign in</a>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="top" id="topNav">
+  <div class="top-inner">
+    <a href="index.html" class="brand"><span class="dot"></span><span>pilates<span class="ext">.exe</span></span></a>
+    <div class="top-links">
+      <a href="method.html" data-i18n="nav.method">Method</a>
+      <a href="anatomy.html" data-i18n="nav.anatomy">Anatomy</a>
+      <a href="posture.html" data-i18n="nav.posture">Posture</a>
+      <a href="encyclopedia.html" data-i18n="nav.encyclopedia">Encyclopedia</a>
+      <a href="scoliosis.html" data-i18n="nav.scoliosis">Scoliosis</a>
+      <a href="program.html" data-i18n="nav.program">Program</a>
+      <a href="quiz.html" data-i18n="nav.quiz">Quiz</a>
+      <a href="about.html" class="active" data-i18n="nav.about">About</a>
+    </div>
+    <div class="top-cta">
+      <a href="#" class="mono nav-signin" data-i18n="nav.signin">Sign in</a>
+      <a href="pricing.html" class="btn-pill solid" data-i18n="membership.cta">Create free account →</a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button data-lang-btn="en" onclick="window.PilatesI18n.setLang('en')">EN</button>
+        <button data-lang-btn="th" onclick="window.PilatesI18n.setLang('th')">TH</button>
+      </div>
+      <button class="ham" id="hamBtn" onclick="toggleDrawer()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="about-hero">
+  <div class="about-hero-inner">
+    <div>
+      <div class="eyebrow" data-i18n="about.eyebrow">About · The instructor</div>
+      <h1 class="about-name"><span class="it">Chawanee S.</span> <span class="about-nick">(Chao)</span></h1>
+      <p class="about-roles">
+        <em data-i18n="about.role.line1">Tech girl. Gym girl.</em><br/>
+        <span data-i18n="about.role.line2a">Certified Yoga Teacher · </span><em data-i18n="about.role.line2b">Yoga Therapy</em><br/>
+        <span data-i18n="about.role.line3a">Pilates Instructor </span><em data-i18n="about.role.line3b">(in training)</em>
+      </p>
+      <div class="contact-chips">
+        <span class="chip"><span class="k" data-i18n="about.chip.location">location</span> <span data-i18n="about.chip.city">Bangkok, Thailand</span></span>
+        <a href="mailto:chawanee.sun@gmail.com" class="chip"><span class="k" data-i18n="about.chip.email">email</span> chawanee.sun@gmail.com</a>
+      </div>
+    </div>
+    <div class="about-portrait">
+      <img src="images/chao.jpg" alt="Chawanee S. (Chao) — Pilates instructor" width="3600" height="2400" loading="lazy" decoding="async" />
+    </div>
+  </div>
+</header>
+
+<!-- SUMMARY -->
+<section class="blk pad">
+  <div class="section-head reveal">
+    <div class="num">§ 01</div>
+    <div class="title"><span data-i18n="about.s1.titleA">Where Algorithmic</span> <em data-i18n="about.s1.titleB">Precision</em> <span data-i18n="about.s1.titleC">Meets Mindful Movement</span></div>
+  </div>
+  <div class="summary-layout">
+    <div class="summary-body reveal">
+      <p data-i18n="about.s1.p1">Hi everyone! My name is Chao. I am currently training to become a Pilates instructor. My life revolves around two worlds that might seem polar opposite:</p>
+      <p data-i18n="about.s1.p2">One is the world of Data Science, which I'm currently upgrading toward AI Engineering. The other is the physical world where I push my limits as a Yoga Instructor and HYROX athlete. However, the perfect bridge I've discovered between these two worlds is Pilates.</p>
+      <p data-i18n="about.s1.p3">For me, Pilates isn't just exercise; it is the science of 'Contrology'—a practice filled with fascinating logic:</p>
+      <ul class="about-logic-list">
+        <li><span class="about-logic-key" data-i18n="about.s1.logic.input.k">Input:</span> <span data-i18n="about.s1.logic.input.v">Every breath, calculated and intentional.</span></li>
+        <li><span class="about-logic-key" data-i18n="about.s1.logic.proc.k">Processing:</span> <span data-i18n="about.s1.logic.proc.v">The alignment of structure and the activation of the core.</span></li>
+        <li><span class="about-logic-key" data-i18n="about.s1.logic.out.k">Output:</span> <span data-i18n="about.s1.logic.out.v">Every movement executed with maximum efficiency.</span></li>
+      </ul>
+      <p data-i18n="about.s1.p4">It's exactly like optimizing an AI model to achieve peak precision.</p>
+      <p data-i18n="about.s1.p5">I've created this space to share a different perspective. I want to be a Pilates instructor who helps you understand your body deeply — just as I understand data mechanisms — so that every movement you make is defined by control, precision, purpose, and your absolute maximum potential. ^^</p>
+    </div>
+    <div class="vision-board reveal delay-1">
+      <figure class="vb-photo">
+        <img src="images/vb-hyrox.jpg" alt="HYROX competition — sled push, wall balls, burpees" loading="lazy" decoding="async" />
+        <figcaption class="vb-cap" data-i18n="about.vb.hyrox">HYROX · the floor</figcaption>
+      </figure>
+      <figure class="vb-photo">
+        <img src="images/vb-pilates.jpg" alt="Pilates studio — reformer, chair and sound bowls" loading="lazy" decoding="async" />
+        <figcaption class="vb-cap" data-i18n="about.vb.studio">The studio · reformer &amp; sound</figcaption>
+      </figure>
+      <figure class="vb-photo">
+        <img src="images/vb-studio.jpg" alt="Teaching a class with a city view" loading="lazy" decoding="async" />
+        <figcaption class="vb-cap" data-i18n="about.vb.teaching">Teaching · Bangkok</figcaption>
+      </figure>
+      <figure class="vb-photo">
+        <img src="images/vb-yoga.jpg" alt="Yoga practice in class" loading="lazy" decoding="async" />
+        <figcaption class="vb-cap" data-i18n="about.vb.yoga">Yoga practice</figcaption>
+      </figure>
+      <figure class="vb-photo">
+        <img src="images/vb-india.jpg" alt="Yoga teacher-training ceremony, Yoga Vidya Gurukul, India" loading="lazy" decoding="async" />
+        <figcaption class="vb-cap" data-i18n="about.vb.india">Yoga Vidya Gurukul · India</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="blk alt pad">
+  <div class="section-head reveal">
+    <div class="num">§ 02</div>
+    <div class="title"><em data-i18n="about.s2.title">Education</em></div>
+  </div>
+  <div class="entry reveal">
+    <div class="when">2024</div>
+    <div>
+      <h3 data-i18n="about.edu.msc.degree">Master of Science in Computer Science</h3>
+      <div class="org" data-i18n="about.edu.msc.org">Thammasat University</div>
+      <ul>
+        <li><span data-i18n="about.edu.msc.pub">Published</span> <strong>"Multi-Label Classification for Low-Resource Issue Tickets with BERT,"</strong> 2024 IEEE International Conference on Cybernetics and Innovations (ICCI).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="entry reveal">
+    <div class="when">2016</div>
+    <div>
+      <h3 data-i18n="about.edu.bba.degree">Bachelor of International Business Management in Accounting and Finance</h3>
+      <div class="org" data-i18n="about.edu.bba.org">Ritsumeikan Asia Pacific University, Japan</div>
+      <ul>
+        <li data-i18n="about.edu.bba.li1">Full Tuition Reduction Scholarship.</li>
+        <li data-i18n="about.edu.bba.li2">International Exchange Program (Year 3) at University of Hertfordshire, UK.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- LANGUAGES + CERTIFICATIONS -->
+<section class="blk pad">
+  <div class="section-head reveal">
+    <div class="num">§ 03</div>
+    <div class="title"><span data-i18n="about.s3.titleA">Languages</span> <em data-i18n="about.s3.titleB">&amp; credentials</em></div>
+  </div>
+  <div class="two-up">
+    <div class="reveal">
+      <div class="minihead" data-i18n="about.s3.langHead">Languages</div>
+      <div class="lang-list">
+        <div class="lang-row"><span class="name" data-i18n="about.lang.thai">Thai</span><span class="level" data-i18n="about.lang.fluent">Fluent</span></div>
+        <div class="lang-row"><span class="name" data-i18n="about.lang.english">English</span><span class="level" data-i18n="about.lang.bilingual">Bilingual</span></div>
+        <div class="lang-row"><span class="name" data-i18n="about.lang.japanese">Japanese</span><span class="level" data-i18n="about.lang.intermediate">Intermediate</span></div>
+        <div class="lang-row"><span class="name" data-i18n="about.lang.chinese">Chinese</span><span class="level">HSK 4</span></div>
+      </div>
+    </div>
+    <div class="reveal delay-1">
+      <div class="minihead" data-i18n="about.s3.certHead">Certifications &amp; Achievements</div>
+      <div class="cert-list">
+        <div class="cert">
+          <div class="yr">2026</div>
+          <h4 data-i18n="about.cert.c1.t">HYROX Bangkok Solo Finisher</h4>
+          <p data-i18n="about.cert.c1.d">Finished within 1:54 hours.</p>
+        </div>
+        <div class="cert">
+          <div class="yr">2026</div>
+          <h4 data-i18n="about.cert.c2.t">International Yoga Conference</h4>
+          <p data-i18n="about.cert.c2.d">Participant · Yoga Vidya Gurukul (India).</p>
+        </div>
+        <div class="cert">
+          <div class="yr">2026</div>
+          <h4 data-i18n="about.cert.c3.t">Scoliosis Intervention Training</h4>
+          <p data-i18n="about.cert.c3.d">16-Hour Training — Optimizing Outcomes from Assessments to Exercise Progression · Synergy Pilates Studio.</p>
+        </div>
+        <div class="cert">
+          <div class="yr">2025</div>
+          <h4 data-i18n="about.cert.c4.t">Sound Healing Training</h4>
+          <p data-i18n="about.cert.c4.d">Crystal bowls and Tibetan bowls.</p>
+        </div>
+        <div class="cert">
+          <div class="yr">2025</div>
+          <h4 data-i18n="about.cert.c5.t">75-Hour Yoga Therapy &amp; Ayurveda</h4>
+          <p data-i18n="about.cert.c5.d">Certified by Yoga Vidya Gurukul · Bangkok Yoga.</p>
+        </div>
+        <div class="cert">
+          <div class="yr">2025</div>
+          <h4 data-i18n="about.cert.c6.t">200-Hour Certified Yoga Teacher</h4>
+          <p data-i18n="about.cert.c6.d">Certified by Bangkok Yoga, Yoga Vidya Gurukul (India), Yoga Alliance (RYT-200), and the Ministry of Education (Thailand).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="pad" style="padding-top:clamp(48px,6vw,80px);padding-bottom:clamp(48px,6vw,80px);">
+  <div class="coffee-support reveal">
+    <div class="coffee-text">
+      <div class="coffee-head">☕ <span data-i18n="coffee.head">Buy me a coffee</span></div>
+      <p data-i18n="coffee.body">pilates.exe is free, and always will be. If it has helped your practice or your teaching, a coffee keeps the late-night updates coming. Thank you — truly.</p>
+      <div class="coffee-meta" data-i18n="coffee.meta">PromptPay · Thai QR · scan with any banking app</div>
+    </div>
+    <figure class="coffee-qr">
+      <img src="images/coffee-qr.png" alt="PromptPay QR code — support pilates.exe" loading="lazy" decoding="async" />
+    </figure>
+  </div>
+</div>
+
+<!-- MEMBER MENU -->
+<div class="member-menu-overlay" id="memberMenuOverlay"></div>
+<div class="member-menu" id="memberMenu" role="menu" aria-hidden="true">
+  <div class="member-menu-id">
+    <div class="nm" id="memberMenuName">Member</div>
+    <div class="em" id="memberMenuEmail"></div>
+  </div>
+  <div class="member-menu-eyebrow" data-i18n="member.modules">Your modules</div>
+  <a href="anatomy.html" role="menuitem"><span data-i18n="footer.link.anatomy">Anatomy module</span><span class="arr">→</span></a>
+  <a href="encyclopedia.html" role="menuitem"><span data-i18n="footer.link.encyclopedia">Encyclopedia</span><span class="arr">→</span></a>
+  <a href="scoliosis.html" role="menuitem"><span data-i18n="footer.link.scoliosis">Scoliosis protocol</span><span class="arr">→</span></a>
+  <a href="quiz.html" role="menuitem"><span data-i18n="footer.link.quiz">Interactive quiz</span><span class="arr">→</span></a>
+  <div class="member-menu-sep"></div>
+  <div class="member-menu-eyebrow" data-i18n="member.programs">Your programs</div>
+  <div id="memberMenuPrograms"></div>
+  <div class="member-menu-sep"></div>
+  <button type="button" id="memberMenuProfile" role="menuitem" data-i18n="member.account">Manage account</button>
+  <button type="button" class="signout" id="memberMenuSignout" role="menuitem" data-i18n="member.signout">Sign out</button>
+</div>
+
+<footer class="colophon">
+  <div><a href="index.html" data-i18n="about.footer.back">← Back to pilates.exe</a></div>
+  <div>© 2026 pilates.exe · Chawanee S.</div>
+</footer>
+
+<script src="shared/i18n.js"></script>
+
+<script>
+const nav = document.getElementById("topNav");
+window.addEventListener("scroll", () => {
+  nav.classList.toggle("scrolled", window.scrollY > 40);
+}, { passive: true });
+
+function toggleDrawer(){
+  const d=document.getElementById("drawer"),o=document.getElementById("drawerOverlay"),h=document.getElementById("hamBtn");
+  const open=d.classList.toggle("open");
+  o.classList.toggle("open",open);h.classList.toggle("open",open);
+  document.body.style.overflow=open?"hidden":"";
+}
+function closeDrawer(){
+  document.getElementById("drawer").classList.remove("open");
+  document.getElementById("drawerOverlay").classList.remove("open");
+  document.getElementById("hamBtn").classList.remove("open");
+  document.body.style.overflow="";
+}
+
+const revealIO=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");revealIO.unobserve(e.target);}});
+},{threshold:.08,rootMargin:"0px 0px -5% 0px"});
+document.querySelectorAll(".reveal").forEach(el=>revealIO.observe(el));
+
+// ── Clerk authentication ──
+async function bootClerk() {
+  const start = Date.now();
+  while (!window.Clerk) {
+    if (Date.now() - start > 12000) throw new Error("Clerk script did not load");
+    await new Promise(r => setTimeout(r, 30));
+  }
+  await window.Clerk.load();
+  return window.Clerk;
+}
+window.clerkReady = bootClerk();
+
+function openAuth(mode) {
+  if (typeof closeDrawer === "function") closeDrawer();
+  window.clerkReady.then(clerk => {
+    if (mode === "signin") clerk.openSignIn();
+    else clerk.openSignUp();
+  }).catch(() => {
+    alert("Sign-up is temporarily unavailable. If you use an ad or tracker blocker, please disable it for this site and reload.");
+  });
+}
+window.openAuth = openAuth;
+
+// ── Member dropdown menu ──
+const memberMenu = document.getElementById("memberMenu");
+const memberMenuOverlay = document.getElementById("memberMenuOverlay");
+
+function positionMemberMenu() {
+  const anchor = document.querySelector('nav.top .top-cta a.mono');
+  if (!anchor) return;
+  const r = anchor.getBoundingClientRect();
+  const mw = memberMenu.offsetWidth || 262;
+  let left = Math.min(Math.max(12, r.right - mw), window.innerWidth - mw - 12);
+  memberMenu.style.left = left + "px";
+  memberMenu.style.top = (r.bottom + 10) + "px";
+}
+function renderMemberPrograms(user) {
+  const box = document.getElementById("memberMenuPrograms");
+  if (!box) return;
+  box.textContent = "";
+  const programs = (user && user.unsafeMetadata && Array.isArray(user.unsafeMetadata.programs))
+    ? user.unsafeMetadata.programs : [];
+  if (!programs.length) {
+    const empty = document.createElement("div");
+    empty.className = "member-menu-empty";
+    empty.textContent = "No saved programs yet";
+    box.appendChild(empty);
+    return;
+  }
+  programs.forEach((p) => {
+    const a = document.createElement("a");
+    a.href = "program.html";
+    a.className = "member-menu-prog";
+    a.setAttribute("role", "menuitem");
+    const nm = document.createElement("span");
+    nm.textContent = p.name || "Untitled program";
+    const arr = document.createElement("span");
+    arr.className = "arr";
+    arr.textContent = "→";
+    a.appendChild(nm);
+    a.appendChild(arr);
+    box.appendChild(a);
+  });
+}
+
+function openMemberMenu() {
+  const user = window.Clerk && window.Clerk.user;
+  if (!user) return;
+  document.getElementById("memberMenuName").textContent =
+    user.fullName || user.firstName || user.username || "Member";
+  const email = user.primaryEmailAddress && user.primaryEmailAddress.emailAddress;
+  document.getElementById("memberMenuEmail").textContent = email || "";
+  renderMemberPrograms(user);
+  positionMemberMenu();
+  memberMenu.classList.add("open");
+  memberMenuOverlay.classList.add("open");
+  memberMenu.setAttribute("aria-hidden", "false");
+}
+function closeMemberMenu() {
+  memberMenu.classList.remove("open");
+  memberMenuOverlay.classList.remove("open");
+  memberMenu.setAttribute("aria-hidden", "true");
+}
+function toggleMemberMenu() {
+  if (typeof closeDrawer === "function") closeDrawer();
+  if (memberMenu.classList.contains("open")) closeMemberMenu();
+  else openMemberMenu();
+}
+memberMenuOverlay.addEventListener("click", closeMemberMenu);
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeMemberMenu(); });
+window.addEventListener("resize", () => {
+  if (memberMenu.classList.contains("open")) positionMemberMenu();
+});
+memberMenu.querySelectorAll('a[href]').forEach(a => {
+  a.addEventListener("click", closeMemberMenu);
+});
+document.getElementById("memberMenuProfile").addEventListener("click", () => {
+  closeMemberMenu();
+  window.clerkReady.then(c => { if (c.openUserProfile) c.openUserProfile(); });
+});
+document.getElementById("memberMenuSignout").addEventListener("click", () => {
+  closeMemberMenu();
+  if (window.Clerk) window.Clerk.signOut();
+});
+
+// Sign-in links: open auth when signed out, open the member menu when signed in.
+const signInLinks = document.querySelectorAll('a[data-i18n="nav.signin"]');
+signInLinks.forEach(a => {
+  a.addEventListener("click", (e) => {
+    e.preventDefault();
+    const clerk = window.Clerk;
+    if (clerk && clerk.user) toggleMemberMenu();
+    else openAuth("signin");
+  });
+});
+
+// "Create account" buttons → open Clerk sign-up
+document.querySelectorAll(".btn-pill.solid").forEach(btn => {
+  const txt = (btn.textContent || "").trim().toLowerCase();
+  if (txt.includes("account")) {
+    btn.addEventListener("click", (e) => { e.preventDefault(); openAuth("signup"); });
+  }
+});
+
+// Reflect Clerk auth state into the nav.
+function reflectClerkAuth() {
+  const user = window.Clerk && window.Clerk.user;
+  signInLinks.forEach(a => {
+    if (user) {
+      a.removeAttribute("data-i18n");
+      a.textContent = "";
+      if (user.imageUrl) {
+        const im = document.createElement("img");
+        im.className = "nav-avatar";
+        im.src = user.imageUrl;
+        im.alt = user.firstName || user.username || "Account";
+        a.appendChild(im);
+      } else {
+        a.textContent = "· " + (user.firstName || user.username || "Account");
+      }
+      a.title = "Account menu";
+    } else {
+      a.setAttribute("data-i18n", "nav.signin");
+      a.textContent = (window.PilatesI18n ? window.PilatesI18n.t("nav.signin") : "Sign in");
+      a.removeAttribute("title");
+    }
+  });
+  document.documentElement.setAttribute("data-auth", user ? "in" : "out");
+}
+window.clerkReady.then(clerk => {
+  reflectClerkAuth();
+  clerk.addListener(() => reflectClerkAuth());
+}).catch(() => {});
+</script>
+</body>
+</html>

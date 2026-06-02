@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Anatomy Module — pilates.exe</title>
+<meta name="description" content="An interactive plate of 43 muscle groups — hover, click, prescribe. The complete muscle atlas follows." />
+<link rel="canonical" href="https://pilatesexe.vercel.app/anatomy.html" />
+<meta name="robots" content="index,follow" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="pilates.exe" />
+<meta property="og:title" content="Anatomy Module — pilates.exe" />
+<meta property="og:description" content="An interactive plate of 43 muscle groups. Hover any group to identify; click to open its prescription." />
+<meta property="og:url" content="https://pilatesexe.vercel.app/anatomy.html" />
+<meta property="og:image" content="https://pilatesexe.vercel.app/images/hero-cadillac.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<meta name="theme-color" content="#8b0000" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=Bai+Jamjuree:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="shared/site.css" />
+<link rel="stylesheet" href="shared/encyclopedia.css" />
+<script
+  async
+  crossorigin="anonymous"
+  data-clerk-publishable-key="pk_test_c3Rhci1mb3dsLTk4LmNsZXJrLmFjY291bnRzLmRldiQ"
+  src="https://cdn.jsdelivr.net/npm/@clerk/clerk-js@5/dist/clerk.browser.js"
+></script>
+</head>
+<body data-page="anatomy">
+
+<main>
+<section id="anatomy" class="anatomy" style="border-top:0;padding-top:clamp(96px,14vh,160px);">
+  <div class="pad" style="padding-bottom:0">
+    <div class="section-head reveal">
+      <div class="num" data-i18n="anatomy.num">§ 02 · The plate</div>
+      <div class="title"><span data-i18n="anatomy.title.a">The</span> <em data-i18n="anatomy.title.b">anatomy</em> <span data-i18n="anatomy.title.c">module</span></div>
+      <div class="meta"><span data-i18n="anatomy.meta">interactive · hover · click</span><br/>⌨ press f / b / d</div>
+    </div>
+    <p class="anatomy-lede reveal" data-i18n="anatomy.lede.full">
+      A live anatomical reference — 43 muscles on the interactive plate. Hover any group to identify; click to open its <em>prescription</em> — function, clinical pattern, and the classical Pilates exercises that recruit it. Toggle the layer to surface the deep core — <em>transversus abdominis</em>, the diaphragm and the multifidi — that most platforms hide. The complete muscle atlas follows below.
+    </p>
+  </div>
+  <div id="anatomy-root" class="pad"></div>
+
+  <div class="muscle-ref pad reveal">
+    <div class="muscle-ref-head">
+      <span class="mr-num" data-i18n="mratlas.appendix">§ 02 · Appendix</span>
+      <h3 data-i18n="mratlas.title">The complete muscle atlas</h3>
+      <p data-i18n="mratlas.intro">Every muscle of the human movement system, grouped by region — the full reference behind the interactive plate above. Names marked on the plate are explorable; the rest are catalogued here for completeness.</p>
+    </div>
+    <div class="muscle-ref-grid">
+
+      <div class="mr-group">
+        <div class="mr-group-head"><span class="mr-i">01</span> <span data-i18n="mratlas.g1">Head &amp; Neck</span></div>
+        <figure class="mr-fig"><img src="images/neck_muscles.png" alt="Head and neck muscle anatomy diagram" loading="lazy" decoding="async"/></figure>
+        <ul class="mr-list">
+          <li><span class="mr-m">Platysma</span> — <span data-i18n="mratlas.d.platysma">depresses the jaw &amp; lower lip</span></li>
+          <li><span class="mr-m">Sternocleidomastoid</span> — <span data-i18n="mratlas.d.scm">flexes &amp; rotates the head</span></li>
+          <li><span class="mr-m">Levator scapulae</span> — <span data-i18n="mratlas.d.levscap">elevates the scapula</span></li>
+          <li><span class="mr-m">Longus colli</span> — <span data-i18n="mratlas.d.longuscolli">flexes &amp; side-bends the neck</span></li>
+          <li><span class="mr-m">Splenius capitis</span> — <span data-i18n="mratlas.d.splenius">rotates &amp; extends the head</span></li>
+          <li><span class="mr-m">Semispinalis capitis</span> — <span data-i18n="mratlas.d.semispinalis">extends the head &amp; neck</span></li>
+        </ul>
+      </div>
+
+      <div class="mr-group">
+        <div class="mr-group-head"><span class="mr-i">02</span> <span data-i18n="mratlas.g2">Back &amp; Spine</span></div>
+        <figure class="mr-fig"><img src="images/back_spine.png" alt="Back and spine muscle anatomy diagram" loading="lazy" decoding="async"/></figure>
+        <div class="mr-sub" data-i18n="mratlas.s.superficial">Superficial</div>
+        <p class="mr-flow"><span class="mr-m">Trapezius</span> · <span class="mr-m">Latissimus dorsi</span> · <span class="mr-m">Deltoid</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.erector">Deep · erector spinae</div>
+        <p class="mr-flow"><span class="mr-m">Iliocostalis</span> (lumborum, thoracis, cervicis) · <span class="mr-m">Longissimus</span> (thoracis, cervicis, capitis) · <span class="mr-m">Spinalis</span> (thoracis, cervicis, capitis) · <span class="mr-m">Quadratus lumborum</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.deepest">Deepest layer</div>
+        <p class="mr-flow"><span class="mr-m">Multifidus</span> · <span class="mr-m">Rotatores</span> · <span class="mr-m">Interspinales</span> · <span class="mr-m">Intertransversarii</span></p>
+      </div>
+
+      <div class="mr-group">
+        <div class="mr-group-head"><span class="mr-i">03</span> <span data-i18n="mratlas.g3">Respiration</span></div>
+        <figure class="mr-fig"><img src="images/respiration.png" alt="Respiratory muscles anatomy diagram" loading="lazy" decoding="async"/></figure>
+        <ul class="mr-list">
+          <li><span class="mr-m">Diaphragm</span> — <span data-i18n="mratlas.d.diaphragm">primary muscle of inhalation</span></li>
+          <li><span class="mr-m">External intercostals</span> — <span data-i18n="mratlas.d.extintercostals">elevate the ribs · inhalation</span></li>
+          <li><span class="mr-m">Internal intercostals</span> — <span data-i18n="mratlas.d.intintercostals">depress the ribs · exhalation</span></li>
+          <li><span class="mr-m">Transversus thoracis</span> — <span data-i18n="mratlas.d.transthoracis">accessory expiration</span></li>
+          <li><span class="mr-m">Scalenes</span> — <span data-i18n="mratlas.d.scalenes">accessory inspiration</span></li>
+        </ul>
+      </div>
+
+      <div class="mr-group">
+        <div class="mr-group-head"><span class="mr-i">04</span> <span data-i18n="mratlas.g4">Abdominals</span></div>
+        <figure class="mr-fig"><img src="images/abdominal.png" alt="Abdominal muscles anatomy diagram" loading="lazy" decoding="async"/></figure>
+        <ul class="mr-list">
+          <li><span class="mr-m">Rectus abdominis</span> — <span data-i18n="mratlas.d.rectusabd">trunk flexion</span></li>
+          <li><span class="mr-m">External oblique</span> — <span data-i18n="mratlas.d.oblique">rotation &amp; lateral flexion</span></li>
+          <li><span class="mr-m">Internal oblique</span> — <span data-i18n="mratlas.d.oblique">rotation &amp; lateral flexion</span></li>
+          <li><span class="mr-m">Transversus abdominis</span> — <span data-i18n="mratlas.d.tva">the deep core corset</span></li>
+          <li><span class="mr-m">Pyramidalis</span> — <span data-i18n="mratlas.d.pyramidalis">tenses the linea alba</span></li>
+          <li><span class="mr-m">Psoas major</span> — <span data-i18n="mratlas.d.psoas">flexes the trunk &amp; thigh</span></li>
+        </ul>
+      </div>
+
+      <div class="mr-group">
+        <div class="mr-group-head"><span class="mr-i">05</span> <span data-i18n="mratlas.g5">Shoulder &amp; Chest</span></div>
+        <figure class="mr-fig"><img src="images/shoulder_and_chest.png" alt="Shoulder and chest muscle anatomy diagram" loading="lazy" decoding="async"/></figure>
+        <div class="mr-sub" data-i18n="mratlas.s.scapular">Scapular movers</div>
+        <p class="mr-flow"><span class="mr-m">Pectoralis minor</span> · <span class="mr-m">Subclavius</span> · <span class="mr-m">Trapezius</span> · <span class="mr-m">Levator scapulae</span> · <span class="mr-m">Rhomboid major</span> · <span class="mr-m">Rhomboid minor</span> · <span class="mr-m">Serratus anterior</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.humeral">Humeral movers</div>
+        <p class="mr-flow"><span class="mr-m">Pectoralis major</span> · <span class="mr-m">Latissimus dorsi</span> · <span class="mr-m">Deltoid</span> · <span class="mr-m">Coracobrachialis</span> · <span class="mr-m">Teres major</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.cuff">Rotator cuff</div>
+        <p class="mr-flow"><span class="mr-m">Subscapularis</span> · <span class="mr-m">Supraspinatus</span> · <span class="mr-m">Infraspinatus</span> · <span class="mr-m">Teres minor</span></p>
+      </div>
+
+      <div class="mr-group">
+        <div class="mr-group-head"><span class="mr-i">06</span> <span data-i18n="mratlas.g6">Arm, Forearm &amp; Hand</span></div>
+        <figure class="mr-fig"><img src="images/arm.png" alt="Arm, forearm and hand muscle anatomy diagram" loading="lazy" decoding="async"/></figure>
+        <div class="mr-sub" data-i18n="mratlas.s.upperarm">Upper arm</div>
+        <p class="mr-flow"><span class="mr-m">Biceps brachii</span> · <span class="mr-m">Brachialis</span> · <span class="mr-m">Triceps brachii</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.forearmrot">Forearm · rotation</div>
+        <p class="mr-flow"><span class="mr-m">Supinator</span> · <span class="mr-m">Pronator teres</span> · <span class="mr-m">Pronator quadratus</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.forearmflex">Forearm · flexors</div>
+        <p class="mr-flow"><span class="mr-m">Flexor carpi radialis</span> · <span class="mr-m">Palmaris longus</span> · <span class="mr-m">Flexor carpi ulnaris</span> · <span class="mr-m">Flexor digitorum superficialis</span> · <span class="mr-m">Flexor digitorum profundus</span> · <span class="mr-m">Flexor pollicis longus</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.forearmext">Forearm · extensors</div>
+        <p class="mr-flow"><span class="mr-m">Extensor carpi radialis longus &amp; brevis</span> · <span class="mr-m">Extensor digitorum</span> · <span class="mr-m">Extensor digiti minimi</span> · <span class="mr-m">Extensor carpi ulnaris</span> · <span class="mr-m">Extensor pollicis longus &amp; brevis</span> · <span class="mr-m">Abductor pollicis longus</span> · <span class="mr-m">Extensor indicis</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.thenar">Hand · thenar</div>
+        <p class="mr-flow"><span class="mr-m">Abductor pollicis brevis</span> · <span class="mr-m">Flexor pollicis brevis</span> · <span class="mr-m">Opponens pollicis</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.handinter">Hand · intermediate</div>
+        <p class="mr-flow"><span class="mr-m">Lumbricals 1–4</span> · <span class="mr-m">Adductor pollicis</span> · <span class="mr-m">Palmar interossei 1–3</span> · <span class="mr-m">Dorsal interossei 1–4</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.hypothenar">Hand · hypothenar</div>
+        <p class="mr-flow"><span class="mr-m">Palmaris brevis</span> · <span class="mr-m">Abductor digiti minimi</span> · <span class="mr-m">Flexor digiti minimi</span> · <span class="mr-m">Opponens digiti minimi</span></p>
+      </div>
+
+      <div class="mr-group">
+        <div class="mr-group-head"><span class="mr-i">07</span> <span data-i18n="mratlas.g7">Hip &amp; Pelvis</span></div>
+        <figure class="mr-fig"><img src="images/hip.png" alt="Hip and pelvis muscle anatomy diagram" loading="lazy" decoding="async"/></figure>
+        <div class="mr-sub" data-i18n="mratlas.s.pelvicfloor">Pelvic floor</div>
+        <p class="mr-flow"><span class="mr-m">Levator ani</span> · <span class="mr-m">Coccygeus</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.gluteals">Gluteals</div>
+        <p class="mr-flow"><span class="mr-m">Gluteus maximus</span> · <span class="mr-m">Gluteus medius</span> · <span class="mr-m">Gluteus minimus</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.deeprotators">Deep lateral rotators</div>
+        <p class="mr-flow"><span class="mr-m">Piriformis</span> · <span class="mr-m">Obturator internus &amp; externus</span> · <span class="mr-m">Superior &amp; inferior gemellus</span> · <span class="mr-m">Quadratus femoris</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.hip">Hip</div>
+        <p class="mr-flow"><span class="mr-m">Tensor fasciae latae</span> — <span data-i18n="mratlas.d.tfl">hip flexion &amp; abduction</span></p>
+      </div>
+
+      <div class="mr-group">
+        <div class="mr-group-head"><span class="mr-i">08</span> <span data-i18n="mratlas.g8">Thigh</span></div>
+        <figure class="mr-fig"><img src="images/thigh.png" alt="Thigh muscle anatomy diagram" loading="lazy" decoding="async"/></figure>
+        <div class="mr-sub" data-i18n="mratlas.s.quads">Anterior · quadriceps femoris</div>
+        <p class="mr-flow"><span class="mr-m">Rectus femoris</span> · <span class="mr-m">Vastus lateralis</span> · <span class="mr-m">Vastus medialis</span> · <span class="mr-m">Vastus intermedius</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.antother">Anterior · other</div>
+        <p class="mr-flow"><span class="mr-m">Sartorius</span> · <span class="mr-m">Iliopsoas</span> (psoas major + iliacus)</p>
+        <div class="mr-sub" data-i18n="mratlas.s.adductors">Medial · adductors</div>
+        <p class="mr-flow"><span class="mr-m">Adductor magnus</span> · <span class="mr-m">Adductor longus</span> · <span class="mr-m">Adductor brevis</span> · <span class="mr-m">Pectineus</span> · <span class="mr-m">Gracilis</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.hamstrings">Posterior · hamstrings</div>
+        <p class="mr-flow"><span class="mr-m">Biceps femoris</span> · <span class="mr-m">Semitendinosus</span> · <span class="mr-m">Semimembranosus</span></p>
+      </div>
+
+      <div class="mr-group">
+        <div class="mr-group-head"><span class="mr-i">09</span> <span data-i18n="mratlas.g9">Lower Leg &amp; Foot</span></div>
+        <figure class="mr-fig"><img src="images/lower_leg.png" alt="Lower leg and foot muscle anatomy diagram" loading="lazy" decoding="async"/></figure>
+        <div class="mr-sub" data-i18n="mratlas.s.antleg">Anterior leg</div>
+        <p class="mr-flow"><span class="mr-m">Tibialis anterior</span> · <span class="mr-m">Extensor hallucis longus</span> · <span class="mr-m">Extensor digitorum longus</span> · <span class="mr-m">Peroneus tertius</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.latleg">Lateral leg</div>
+        <p class="mr-flow"><span class="mr-m">Peroneus longus</span> · <span class="mr-m">Peroneus brevis</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.postlegsup">Posterior leg · superficial</div>
+        <p class="mr-flow"><span class="mr-m">Gastrocnemius</span> · <span class="mr-m">Soleus</span> · <span class="mr-m">Plantaris</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.postlegdeep">Posterior leg · deep</div>
+        <p class="mr-flow"><span class="mr-m">Popliteus</span> · <span class="mr-m">Flexor hallucis longus</span> · <span class="mr-m">Flexor digitorum longus</span> · <span class="mr-m">Tibialis posterior</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.footdorsal">Foot · dorsal</div>
+        <p class="mr-flow"><span class="mr-m">Extensor digitorum brevis</span> · <span class="mr-m">Extensor hallucis brevis</span></p>
+        <div class="mr-sub" data-i18n="mratlas.s.footplantar">Foot · plantar</div>
+        <p class="mr-flow"><span class="mr-m">Abductor hallucis</span> · <span class="mr-m">Flexor digitorum brevis</span> · <span class="mr-m">Abductor digiti minimi</span> · <span class="mr-m">Quadratus plantae</span> · <span class="mr-m">Lumbricals 1–4</span> · <span class="mr-m">Flexor hallucis brevis</span> · <span class="mr-m">Adductor hallucis</span> · <span class="mr-m">Flexor digiti minimi brevis</span> · <span class="mr-m">Dorsal interossei 1–4</span> · <span class="mr-m">Plantar interossei 1–3</span></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+</main>
+
+<script src="shared/i18n.js"></script>
+<script src="shared/site-chrome.js"></script>
+<script src="shared/anatomy.js"></script>
+<script src="shared/anatomy-body.js"></script>
+<script src="shared/anatomy-stott.js"></script>
+<script src="shared/exercise-svg.js"></script>
+<script src="shared/exercise-videos.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="shared/anatomy-component.jsx"></script>
+<script type="text/babel">
+  // Mount the interactive plate + the modal portal that opens exercise details.
+  ReactDOM.createRoot(document.getElementById("anatomy-root")).render(<AnatomyExplorer />);
+  const modalDiv = document.createElement("div");
+  modalDiv.id = "modal-root";
+  document.body.appendChild(modalDiv);
+  ReactDOM.createRoot(modalDiv).render(<ModalRoot />);
+</script>
+<script>
+  // Load the exercise detail bundle for signed-in members so ExerciseModal can render.
+  const ENC_CACHE_KEY = "pilates_enc_v1";
+  function execBundle(js) {
+    const s = document.createElement("script");
+    s.textContent = js;
+    document.body.appendChild(s);
+    window.dispatchEvent(new Event("pilates:detail-loaded"));
+  }
+  async function loadExerciseDetail() {
+    if (window.PilatesExerciseDetail) return;
+    // Instant path: serve from sessionStorage cache — no network at all.
+    try {
+      const cached = sessionStorage.getItem(ENC_CACHE_KEY);
+      if (cached) { execBundle(cached); return; }
+    } catch (_) {}
+    // Fast path: if Clerk already set __client_uat > 0 the user has an active
+    // session. Fetch immediately using the __session cookie — skips the
+    // clerkReady wait (~2s) and the getToken() round-trip (~500ms).
+    const hasSession = document.cookie.split(";").some(c => {
+      const [k, v] = c.trim().split("=");
+      return k === "__client_uat" && parseInt(v, 10) > 0;
+    });
+    if (hasSession) {
+      try {
+        const res = await fetch("/api/encyclopedia", { credentials: "include" });
+        if (res.ok) {
+          const js = await res.text();
+          try { sessionStorage.setItem(ENC_CACHE_KEY, js); } catch (_) {}
+          execBundle(js);
+          return;
+        }
+      } catch (_) {}
+    }
+    // Fallback: wait for Clerk then use a Bearer token (handles first sign-in
+    // in this browser session before the cookie is written).
+    try {
+      const clerk = await window.clerkReady;
+      if (!clerk.user) return;
+      const token = clerk.session ? await clerk.session.getToken() : null;
+      const res = await fetch("/api/encyclopedia", {
+        headers: token ? { Authorization: "Bearer " + token } : {}
+      });
+      if (!res.ok) return;
+      const js = await res.text();
+      try { sessionStorage.setItem(ENC_CACHE_KEY, js); } catch (_) {}
+      execBundle(js);
+    } catch (_) {}
+  }
+  loadExerciseDetail();
+  window.addEventListener("pilates:auth", loadExerciseDetail);
+</script>
+<script>
+  // Atlas image lightbox — click any .mr-fig img to enlarge.
+  (function() {
+    const overlay = document.createElement("div");
+    overlay.className = "mr-lightbox";
+    overlay.setAttribute("role", "dialog");
+    overlay.setAttribute("aria-modal", "true");
+    overlay.setAttribute("aria-hidden", "true");
+    overlay.innerHTML =
+      '<button class="mr-lightbox-close" type="button" aria-label="Close">×</button>' +
+      '<img alt="" />' +
+      '<div class="mr-lightbox-caption"></div>';
+    document.body.appendChild(overlay);
+    const img = overlay.querySelector("img");
+    const caption = overlay.querySelector(".mr-lightbox-caption");
+    const closeBtn = overlay.querySelector(".mr-lightbox-close");
+    function openLightbox(src, alt) {
+      img.src = src; img.alt = alt || "";
+      caption.textContent = alt || "";
+      overlay.classList.add("open");
+      overlay.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+    function closeLightbox() {
+      overlay.classList.remove("open");
+      overlay.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      setTimeout(() => { if (!overlay.classList.contains("open")) img.src = ""; }, 280);
+    }
+    document.querySelectorAll(".mr-fig img").forEach(el => {
+      el.addEventListener("click", () => openLightbox(el.src, el.alt));
+    });
+    overlay.addEventListener("click", closeLightbox);
+    closeBtn.addEventListener("click", (e) => { e.stopPropagation(); closeLightbox(); });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && overlay.classList.contains("open")) closeLightbox();
+    });
+  })();
+</script>
+</body>
+</html>

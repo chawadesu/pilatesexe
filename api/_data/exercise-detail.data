@@ -1,0 +1,1261 @@
+// Detailed instruction data for the classical Pilates canon
+// Sources: Joseph H. Pilates "Return to Life Through Contrology" (1945),
+// Romana Kryzanowska / Romana's Pilates teacher manuals,
+// Body Control Pilates (Lynne Robinson) & BASI Pilates curriculum,
+// Polestar Pilates evidence-based modifications, PMA Pilates Method Alliance.
+// Exposes window.PilatesExerciseDetail
+
+(function () {
+
+  // ─── Detailed entries for the most-taught classical exercises ──────────────
+  // Each entry: setup (start position), breath (inhale/exhale pattern),
+  // execution (numbered cues), avoid (common errors), modifications,
+  // reps (classical prescription), origin (Pilates' notes when relevant).
+
+  const D = {
+
+    // ════════ MAT — classical order from "Return to Life" ════════
+
+    "M.01": {
+      summary: "The warm-up. 100 small percussive arm beats while holding a curl-up with legs at table-top or extended. Trains breath coordination under abdominal load.",
+      setup: "Supine. Knees bent, feet flat or extended to table-top. Arms long by sides, palms down.",
+      breath: "Inhale 5 counts pumping arms · exhale 5 counts pumping arms. Continue for 10 sets = 100 beats.",
+      execution: [
+        "Curl head, neck, shoulders off the mat — gaze to navel, ribs heavy.",
+        "Float legs to table-top (or extend at 45° for advanced).",
+        "Reach arms long, hovering 4–6 inches off mat.",
+        "Pump arms vigorously — small range, generated from the shoulder, not the elbow.",
+        "Sustain the curl — do not let the head bob with the breath.",
+      ],
+      avoid: ["Sinking through the chest as you fatigue.", "Pumping from the elbow rather than the shoulder.", "Letting low back lift off the mat."],
+      modifications: ["Knees bent (Basic).", "Head down on a small pillow if neck strains.", "Legs extended long, hovering low (Advanced)."],
+      reps: "100 beats · 1 set",
+      origin: "Pilates' first mat exercise — opens every classical session.",
+    },
+
+    "M.02": {
+      summary: "Sequential spinal articulation rolling up from supine to a long C-curve over the legs and back down — vertebra by vertebra.",
+      setup: "Supine. Legs long and zipped together, feet flexed. Arms reach overhead, framing the ears.",
+      breath: "Inhale to lift arms · exhale to peel up · inhale at the top reach · exhale to roll down.",
+      execution: [
+        "Float arms to the ceiling — shoulders stay heavy in the sockets.",
+        "Drop chin to chest, peel the spine off the mat one bone at a time.",
+        "At the top, hollow the belly and reach long over the toes.",
+        "Restack the spine on the way down — pelvis, low back, mid back, shoulders, head — last.",
+        "Arms finish overhead in the long reach.",
+      ],
+      avoid: ["Throwing through with momentum.", "Leading with the chin instead of the chest.", "Feet lifting off the mat (use a strap or partner-assist if hamstrings are tight)."],
+      modifications: ["Bend the knees on the way up.", "Hands on thighs to assist.", "Slow the descent to 8 counts to bias eccentric strength."],
+      reps: "5–8 reps",
+    },
+
+    "M.03": {
+      summary: "Inversion. Legs travel overhead to parallel the floor, then articulate down with control. Spinal flexion + decompression for the lumbar.",
+      setup: "Supine. Legs straight to the ceiling, arms pressing down by the hips, palms flat.",
+      breath: "Inhale to take legs over · exhale to roll down articulating the spine.",
+      execution: [
+        "Engage the abdominals to lift hips and take legs overhead, parallel to the floor.",
+        "Open legs hip-width at the top of the inversion.",
+        "Flex feet, press through the heels.",
+        "Roll down through the spine — articulation comes from the abdominals, not the legs.",
+        "Close the legs as they arrive at vertical, ready to repeat.",
+      ],
+      avoid: ["Loading the cervical spine.", "Throwing legs overhead with momentum.", "Holding the breath."],
+      modifications: ["Skip if any cervical history (HBP, glaucoma, disc).", "Reduce range — only 60° from vertical."],
+      reps: "3 reps legs together overhead, open · 3 reps reverse",
+    },
+
+    "M.04": {
+      summary: "One-legged controlled circles drawn on the ceiling. Hip dissociation while the pelvis remains anchored.",
+      setup: "Supine. One leg long on the mat, the other reaches to the ceiling.",
+      breath: "Inhale to begin the circle, exhale to complete it — one full cycle per breath.",
+      execution: [
+        "Cross the leg to the opposite shoulder, sweep down and around, return up.",
+        "5 reps in each direction, then switch legs.",
+        "Pelvis stays absolutely still — only the femur moves in the hip socket.",
+        "Reach long out the heel of the working leg and the heel of the supporting leg.",
+        "Anchor the opposite hip into the mat.",
+      ],
+      avoid: ["Pelvic rocking.", "Bent supporting leg.", "Loose, swinging quality — circles must be deliberate."],
+      modifications: ["Bend the supporting knee, foot flat (Basic).", "Bend the working knee for tight hamstrings.", "Place hands on pelvis to monitor stillness."],
+      reps: "5 each direction · each leg",
+    },
+
+    "M.05": {
+      summary: "Massage the spine by rolling on the back like a ball — control through balance, not momentum.",
+      setup: "Seated, knees in to chest, hands on shins or under thighs. Heels close to seat. Round into a tight ball.",
+      breath: "Inhale to roll back · exhale to roll up and balance.",
+      execution: [
+        "Find balance just behind the sit-bones.",
+        "Roll back to the tips of the shoulder blades — never on the neck.",
+        "Use the abdominals to roll up; pause at the top in balance.",
+        "Maintain the round shape — never let the feet touch.",
+      ],
+      avoid: ["Rolling onto the neck.", "Losing the C-curve.", "Throwing the legs to roll up."],
+      modifications: ["Hands behind the thighs for more leverage.", "Smaller range, focus on balance only.", "Skip if disc pathology in cervical spine."],
+      reps: "6–10 reps",
+    },
+
+    "M.06": {
+      summary: "Series of 5 — first of the abdominal series. Alternating single-leg pull while curling.",
+      setup: "Supine, head and shoulders curled up, both knees pulled in to chest.",
+      breath: "Inhale 2 leg-changes · exhale 2 leg-changes.",
+      execution: [
+        "Outside hand to the ankle, inside hand to the knee.",
+        "Switch legs in a rhythmic 'pull-pull, switch-switch'.",
+        "Extending leg reaches at 45°, sustained low.",
+        "Pelvis stays anchored, lumbar imprinted.",
+        "Eyes to navel, never let the head drop.",
+      ],
+      avoid: ["Pulling on the neck.", "Rocking the pelvis side to side.", "Letting the working leg drop too low and arching the low back."],
+      modifications: ["Extending leg higher (45°+) for less abdominal load.", "Head supported on a small cushion."],
+      reps: "10 reps each leg",
+    },
+
+    "M.07": {
+      summary: "Double-leg coordination of arms and legs reaching out and circling back — central spine remains immobile.",
+      setup: "Supine, head and shoulders curled up, knees in, hands on shins.",
+      breath: "Inhale to extend out · exhale to circle and return.",
+      execution: [
+        "Reach legs to 45°, arms overhead by the ears — full extension.",
+        "Circle the arms wide and pull the knees back to the chest.",
+        "Maintain the curl-up the entire time — head stays lifted.",
+        "The lower the legs go, the deeper the abdominal load.",
+      ],
+      avoid: ["Letting the low back arch as you extend.", "Bobbing the head with each breath.", "Tension in the shoulders — keep them anchored."],
+      modifications: ["Higher leg angle (60°) to reduce load.", "Hands behind the thighs to help curl up."],
+      reps: "6–10 reps",
+    },
+
+    "M.08": {
+      summary: "Single straight-leg stretch — hamstring length while sustaining the curl.",
+      setup: "Supine, head and shoulders curled up, both legs to the ceiling.",
+      breath: "Inhale 2 pulses · exhale 2 pulses, alternating.",
+      execution: [
+        "Hands hold the calf or ankle of one leg, the other reaches long, hovering above the mat.",
+        "Pulse the top leg toward you twice with light tension.",
+        "Switch legs in a scissor — keep them straight throughout.",
+        "Sustain the curl-up — never lose the abdominal connection.",
+      ],
+      avoid: ["Pulling aggressively on the leg.", "Bouncing in the hamstring stretch.", "Lower leg dropping too close to the mat."],
+      modifications: ["Slight bend in either knee.", "Hands behind thighs to support."],
+      reps: "10 reps each leg",
+    },
+
+    "M.09": {
+      summary: "Double-leg hinge from hips. Major lower-abdominal load.",
+      setup: "Supine, head and shoulders curled, both legs to ceiling, hands behind head.",
+      breath: "Inhale to lower legs · exhale to lift back up.",
+      execution: [
+        "Lower both straight legs as low as the lumbar can stay imprinted.",
+        "Lift the legs back to vertical with the abdominals.",
+        "Range is dictated by control — not by how low you can drop.",
+        "Sustain the curl-up the entire set.",
+      ],
+      avoid: ["Allowing the low back to lift off the mat.", "Using the hip flexors instead of the abs.", "Holding the breath."],
+      modifications: ["Reduce range — only lower 10°.", "Bend knees slightly.", "Head down on a pillow."],
+      reps: "6–8 reps",
+    },
+
+    "M.10": {
+      summary: "Rotation. Elbow-to-opposite-knee bicycle with sustained curl.",
+      setup: "Supine, head and shoulders curled, hands behind head, knees in to chest.",
+      breath: "Inhale 2 twists · exhale 2 twists, alternating.",
+      execution: [
+        "Rotate ribcage toward the bent knee — chase the elbow past the knee.",
+        "Extending leg reaches long, hovering low.",
+        "Lead with the ribcage, not the elbow.",
+        "Pause at the rotation — don't bounce through.",
+      ],
+      avoid: ["Pulling the head with the hands — hands cradle, not crank.", "Rotating only at the shoulders, not the trunk.", "Letting the lower back arch."],
+      modifications: ["Extending leg higher and slower for less load.", "Head supported."],
+      reps: "10 reps each side (alternating)",
+    },
+
+    "M.11": {
+      summary: "Forward articulation in long-sit. The classical 'wave' that vertically stacks every vertebra.",
+      setup: "Seated tall, legs extended slightly wider than mat-width, feet flexed. Arms parallel to floor, shoulder-height.",
+      breath: "Inhale to grow tall · exhale to roll forward.",
+      execution: [
+        "Drop chin and roll forward sequentially — wax over each vertebra in turn.",
+        "Reach the crown forward as the abdominals hollow back into the spine.",
+        "Stack back up vertebra by vertebra to a tall seated start.",
+        "Sit-bones rooted, knees soft if hamstrings tight.",
+      ],
+      avoid: ["Bending forward from the hips (hinge) instead of articulating.", "Losing the press through the heels.", "Slumping at the top."],
+      modifications: ["Sit on a folded towel.", "Soft knees.", "Hands reach to the floor instead of forward."],
+      reps: "3–5 reps",
+    },
+
+    "M.12": {
+      summary: "Balance + articulation. Open-leg V-sit, rock back to the shoulders, return to balance — all with legs straight.",
+      setup: "Seated, balance on sit-bones, legs in a wide V to the ceiling, hands hold ankles.",
+      breath: "Inhale to roll back · exhale to roll up to balance.",
+      execution: [
+        "Find balance with legs in V — chest lifted, shoulders down.",
+        "Roll back to the tips of the shoulders — never the neck.",
+        "Roll up using the abs and balance at the top — do not let the feet touch.",
+      ],
+      avoid: ["Rolling onto the neck.", "Bent knees.", "Letting the feet touch on return."],
+      modifications: ["Hands behind the knees.", "Bend knees if hamstrings tight.", "Skip on cervical issues."],
+      reps: "6 reps",
+    },
+
+    "M.13": {
+      summary: "Pelvic articulation through rotation. Both legs together circle to one side and overhead.",
+      setup: "Supine, both legs to the ceiling, arms by sides pressing down.",
+      breath: "Inhale to circle · exhale to return through center.",
+      execution: [
+        "Take legs to one side and over the head, then circle around and down through center.",
+        "Keep the upper back glued to the mat — do not let the shoulders peel up.",
+        "Reverse the circle on the next rep.",
+        "Range increases gradually — go only as far as control allows.",
+      ],
+      avoid: ["Cervical loading.", "Throwing legs around.", "Letting the upper body twist."],
+      modifications: ["Smaller range.", "Skip on disc / SI issues."],
+      reps: "3 reps each direction",
+    },
+
+    "M.14": {
+      summary: "Rotation + length. Reach past the opposite foot in a 'sawing' motion at the pinky toe.",
+      setup: "Seated tall, legs wide V, feet flexed. Arms long T-shape, shoulder-height.",
+      breath: "Inhale to twist · exhale to saw forward.",
+      execution: [
+        "Twist from the waist to one side, anchor opposite hip.",
+        "Reach the front pinky finger past the opposite pinky toe — 'saw' three times.",
+        "Back arm reaches behind, palm to ceiling.",
+        "Restack to upright before twisting to the other side.",
+      ],
+      avoid: ["Hip lifting on the rotation side.", "Bending knees.", "Forcing the reach — length comes from the spine."],
+      modifications: ["Soft knees.", "Sit on a folded towel.", "Reach to shin instead of toe."],
+      reps: "3 reps each side",
+    },
+
+    "M.15": {
+      summary: "Spinal extension with rocking. Lift chest off the mat, rock forward and back from extended legs.",
+      setup: "Prone, hands under shoulders, legs squeezed together, tops of feet on mat.",
+      breath: "Inhale to lift · exhale to rock forward · inhale rock back · exhale to release.",
+      execution: [
+        "Press into the hands to lift the chest into a long extension.",
+        "Reach arms forward and rock onto the chest as the legs lift behind.",
+        "Continue the see-saw rocking — chest down, legs up — chest up, legs down.",
+      ],
+      avoid: ["Crunching the lumbar.", "Squeezing the glutes (in classical, glutes stay long).", "Holding tension in the neck."],
+      modifications: ["Stay in the lifted position without rocking.", "Reduce extension range.", "Skip with active disc/spondy issues."],
+      reps: "6 rocks",
+    },
+
+    "M.16": {
+      summary: "Hamstring + posterior chain. Single-leg knee bend in prone with two-pulse rhythm.",
+      setup: "Prone, propped on forearms (sphinx), elbows under shoulders, legs squeezed together.",
+      breath: "Inhale to set up · exhale on the two pulses.",
+      execution: [
+        "Pull one heel toward the seat in two crisp pulses — 'kick-kick'.",
+        "Switch legs — sustained extension of the upper body.",
+        "Press the pubic bone down to anchor the pelvis.",
+      ],
+      avoid: ["Lumbar arching as the heel comes in.", "Sinking into the shoulders.", "Letting the leg twist out."],
+      modifications: ["Less range, single pulse.", "Forehead on hands."],
+      reps: "5 reps each leg",
+    },
+
+    "M.17": {
+      summary: "Posterior chain + back extension. Both heels to seat in three pulses, then reach into back extension.",
+      setup: "Prone, hands clasped behind the back at the lumbar.",
+      breath: "Inhale to set up · exhale on the three kicks · inhale to extend.",
+      execution: [
+        "Pull both heels to seat in three crisp pulses.",
+        "Lower legs as you reach the clasped hands toward the feet, lifting the chest.",
+        "Switch the hand clasp on each rep.",
+      ],
+      avoid: ["Crunching the low back.", "Forcing the chest lift through the lumbar.", "Holding the breath."],
+      modifications: ["Hands at sacrum.", "Skip the chest lift.", "Forehead down throughout."],
+      reps: "3 reps each side",
+    },
+
+    "M.18": {
+      summary: "Articulation with arm assistance. Roll up with hands cradling the back of the head, then roll down with control.",
+      setup: "Supine, legs long and shoulder-width, feet flexed. Hands cradle the back of the head.",
+      breath: "Inhale to begin the roll up · exhale up to vertical · inhale to grow tall · exhale to roll down.",
+      execution: [
+        "Lift head, peel the spine up to seated.",
+        "At vertical, lift through the crown of the head and hinge the upper body slightly back.",
+        "Roll down through the spine, articulating each segment.",
+      ],
+      avoid: ["Pulling on the neck with the hands.", "Throwing through with momentum.", "Feet lifting on the way up."],
+      modifications: ["Hands across the chest.", "Bend the knees to assist."],
+      reps: "5–8 reps",
+    },
+
+    "M.19": {
+      summary: "Inversion. Bicycle the legs in the air while balanced on the shoulder blades.",
+      setup: "Supine, take legs overhead to a shoulder-stand position. Hands support the low back.",
+      breath: "Continuous breathing matched to the leg pattern.",
+      execution: [
+        "Scissors: open legs front and back at the inversion, switch in a long scissor.",
+        "Bicycle: pedal slowly, reaching long out the heel.",
+        "Maintain weight on the shoulders, never the neck.",
+      ],
+      avoid: ["Cervical loading.", "Quick uncontrolled movements.", "Skip if any cervical/HBP issue."],
+      modifications: ["Half-shoulder-stand, smaller range.", "Skip for cervical issues."],
+      reps: "5 scissors · 5 bicycles · reverse",
+    },
+
+    "M.20": {
+      summary: "Pelvic articulation supine. Lift hips into bridge, then articulate one leg at a time.",
+      setup: "Supine, knees bent, feet flat hip-width. Arms long by sides.",
+      breath: "Inhale to set up · exhale to lift · inhale to extend leg · exhale to lower.",
+      execution: [
+        "Roll the spine up segment-by-segment to a long bridge.",
+        "Extend one leg to the ceiling, flex the foot, then lower the leg without dropping the hips.",
+        "Lift the leg, switch, repeat.",
+        "Roll the spine down articulating sequentially.",
+      ],
+      avoid: ["Hip dropping on one side.", "Lumbar hyperextension at the top.", "Loss of pelvic level."],
+      modifications: ["Stay in the bridge without extending.", "Smaller leg range."],
+      reps: "3 reps each leg",
+    },
+
+    "M.21": {
+      summary: "Trunk rotation in long-sit. Pulses in each direction explore the limits of axial rotation.",
+      setup: "Seated tall, legs extended together, feet flexed. Arms long T-shape.",
+      breath: "Inhale to grow tall · exhale on the three pulses.",
+      execution: [
+        "Twist to one side in three crisp pulses, sit-bones planted.",
+        "Return to center, then rotate to the other side.",
+        "Both arms move as one piece — back arm doesn't drag.",
+      ],
+      avoid: ["Lifting one hip.", "Slumping.", "Bending the knees."],
+      modifications: ["Sit on a folded towel.", "Soft knees.", "Single twist (no pulses)."],
+      reps: "3 reps each side",
+    },
+
+    "M.22": {
+      summary: "Inversion + extension. Lift hips with legs straight and reach for the toes overhead.",
+      setup: "Supine, both legs to the ceiling, arms by sides pressing down.",
+      breath: "Inhale to lift · exhale to lower with control.",
+      execution: [
+        "Use the abdominals to lift the hips and take the legs to vertical above the shoulders (jackknife).",
+        "Reach the toes overhead in a long arc.",
+        "Lower the legs back through the spine articulation by articulation.",
+      ],
+      avoid: ["Cervical loading.", "Throwing through with momentum.", "Skip with disc, HBP, glaucoma."],
+      modifications: ["Smaller range.", "Skip the jackknife and just do controlled leg lower."],
+      reps: "3 reps",
+    },
+
+    "M.23": {
+      summary: "Hip extension/flexion in side-lying. Foundation of the side-kick series.",
+      setup: "Side-lying, legs forward of the body in a slight L. Bottom hand cradles head, top hand stabilizes in front.",
+      breath: "Inhale forward kick · exhale back kick.",
+      execution: [
+        "Top leg lifts to hip-height, parallel to the floor.",
+        "Kick forward with two crisp pulses, then sweep long behind.",
+        "Pelvis stays absolutely still — only the femur moves.",
+      ],
+      avoid: ["Rocking the pelvis.", "Top hip rolling forward.", "Loss of length in the leg."],
+      modifications: ["Bottom leg can bend for stability.", "Reduce range."],
+      reps: "8–10 reps each side",
+    },
+
+    "M.24": {
+      summary: "Hip abduction. Top leg lifts to the ceiling and lowers with control.",
+      setup: "Side-lying, both legs long and stacked.",
+      breath: "Inhale to lift · exhale to lower.",
+      execution: [
+        "Turn the top leg out slightly (sole faces forward).",
+        "Lift the leg to the ceiling, lower with control.",
+        "Don't let the leg drop — meet the bottom leg with control.",
+      ],
+      avoid: ["Hip hike on the lift.", "Speed.", "Forward rotation of the top hip."],
+      modifications: ["Bottom leg bent.", "Reduce range."],
+      reps: "8 reps each side",
+    },
+
+    "M.25": {
+      summary: "Hip circumduction. Top leg draws small controlled circles.",
+      setup: "Side-lying, both legs long, top leg lifted to hip-height.",
+      breath: "Continuous breathing.",
+      execution: [
+        "Draw small forward circles with the top leg.",
+        "Reverse direction.",
+        "Circles must remain small — discipline over reach.",
+      ],
+      avoid: ["Pelvic motion.", "Large, sloppy circles.", "Loss of length in the leg."],
+      modifications: ["Bottom leg bent for stability."],
+      reps: "5 each direction",
+    },
+
+    "M.26": {
+      summary: "Hip adduction. Inner-thigh isolation — bottom leg lifts to meet the suspended top.",
+      setup: "Side-lying, top leg crosses in front, foot planted on the mat.",
+      breath: "Inhale to lift · exhale to lower.",
+      execution: [
+        "Bottom leg lifts the inseam to the ceiling — small range.",
+        "Anchor the bottom hip down — don't roll back.",
+        "Lengthen out through the heel of the working leg.",
+      ],
+      avoid: ["Lifting from the hip.", "Rocking back.", "Quick movement."],
+      modifications: ["Top leg in front for balance — option to use a yoga block."],
+      reps: "8 reps each side",
+    },
+
+    "M.27": {
+      summary: "Rhythmic side-kick. Top leg taps inside ankle to outside ankle — like a hot potato.",
+      setup: "Side-lying, both legs long. Top hand presses into the mat in front for stability.",
+      breath: "Continuous, matched to the rhythm.",
+      execution: [
+        "Tap the top foot in front of the bottom — 5 small taps.",
+        "Sweep over and tap behind — 5 small taps.",
+        "Maintain pelvic stillness throughout the rhythm.",
+      ],
+      avoid: ["Rocking the pelvis.", "Letting the leg get heavy.", "Breaking the rhythm."],
+      modifications: ["Reduce reps.", "Bottom leg bent."],
+      reps: "5 front + 5 back · 4 sets",
+    },
+
+    "M.28": {
+      summary: "The signature classical 'V'. Lift to a perfect V-sit and roll down with absolute control.",
+      setup: "Supine, legs at 45°, arms reaching long overhead.",
+      breath: "Inhale to begin the lift · exhale into the V · inhale at the top · exhale to roll down.",
+      execution: [
+        "Reach arms toward the toes as the body lifts in one piece into a V.",
+        "Hold the V — fingertips reach toward toes.",
+        "Roll down articulating the spine, returning arms overhead.",
+      ],
+      avoid: ["Throwing up with momentum.", "Crashing the spine on the way down.", "Loss of leg height."],
+      modifications: ["Bend knees (Teaser prep).", "Hands behind thighs to assist.", "Lower leg angle."],
+      reps: "3–5 reps",
+    },
+
+    "M.29": {
+      summary: "Teaser II. From the V-position, lower and lift the legs without losing the trunk.",
+      setup: "Hold the Teaser V, hands reaching toward the feet.",
+      breath: "Exhale to lower legs · inhale to lift.",
+      execution: [
+        "From the V, lower the legs maintaining the chest lift.",
+        "Lift the legs back to the V without changing the trunk.",
+        "Trunk doesn't move — only the legs travel.",
+      ],
+      avoid: ["Rounding the back as the legs lower.", "Loss of leg straightness."],
+      modifications: ["Smaller leg range."],
+      reps: "3 reps",
+    },
+
+    "M.30": {
+      summary: "Teaser III. Roll up and the legs lift to a V simultaneously.",
+      setup: "Supine, arms and legs extended long.",
+      breath: "Exhale to lift · inhale at the V · exhale to lower.",
+      execution: [
+        "From the long supine position, lift the body and legs into a V simultaneously.",
+        "Reach the fingertips toward the toes.",
+        "Lower with control, articulating both ends back to the start.",
+      ],
+      avoid: ["Asynchronous limbs — they must arrive together.", "Throwing up with momentum."],
+      modifications: ["Reduce frequency. Build to it from Teaser I."],
+      reps: "3 reps",
+    },
+
+    "M.31": {
+      summary: "Pelvic rotation in the V-position. Hold Teaser as the legs draw circles.",
+      setup: "Hold the Teaser V, hands behind for support.",
+      breath: "Inhale to circle · exhale to complete.",
+      execution: [
+        "Hold the V — legs draw small circles to one side, then reverse.",
+        "Trunk does not change.",
+      ],
+      avoid: ["Loss of trunk position.", "Wide circles."],
+      modifications: ["Smaller range. Fewer reps."],
+      reps: "3 each direction",
+    },
+
+    "M.32": {
+      summary: "Coordination + posterior chain. Prone alternating opposite arm and leg in a flutter-kick rhythm.",
+      setup: "Prone, arms and legs long, lifted slightly off the mat.",
+      breath: "Inhale 5 counts · exhale 5 counts.",
+      execution: [
+        "Alternate-pattern flutter — opposite arm and leg lifting and lowering in tiny increments.",
+        "Lengthen out through the limbs — don't muscle the lift.",
+        "Eyes down to keep the cervical spine long.",
+      ],
+      avoid: ["Cranking the neck up.", "Crunching the lumbar.", "Tension in the shoulders."],
+      modifications: ["Lift just arms or just legs.", "Reduce range."],
+      reps: "100 beats (10 sets of 10)",
+    },
+
+    "M.33": {
+      summary: "Plank with single-leg lift. Trunk stability against extension load.",
+      setup: "Forearm or hand plank, legs long.",
+      breath: "Inhale to lift the leg · exhale to switch.",
+      execution: [
+        "Hold the plank — pelvis level, ribs knit.",
+        "Lift one leg to hip-height, no higher.",
+        "Switch legs in a controlled exchange.",
+      ],
+      avoid: ["Hip drop.", "Rounded shoulders.", "Lifting the leg too high — pelvis tilts."],
+      modifications: ["Hold the plank without leg lifts.", "Knees down."],
+      reps: "5 each leg",
+    },
+
+    "M.34": {
+      summary: "Reverse plank with leg lift. Posterior chain + scapular stability.",
+      setup: "Long sit, hands behind hips, fingers forward. Lift to a reverse plank.",
+      breath: "Inhale to lift the leg · exhale to switch.",
+      execution: [
+        "Press into the hands and lift the hips to a long line.",
+        "Lift one leg to hip-height, lower with control.",
+        "Switch legs.",
+      ],
+      avoid: ["Hip sag.", "Wrist strain — pivot fingers as needed.", "Lifting the leg too high."],
+      modifications: ["Hold the table-top without leg lifts.", "Forearms instead of hands."],
+      reps: "5 each leg",
+    },
+
+    "M.35": {
+      summary: "Lateral flexion in seated. The classical 'mermaid' — long side bend in figure-4 sit.",
+      setup: "Seated in a 'Z' position, both knees folded to one side. One hand on the mat, the other reaching long overhead.",
+      breath: "Inhale to lengthen · exhale to bend.",
+      execution: [
+        "Reach the top arm long over the head, side-bending toward the bottom hand.",
+        "Lift both sit-bones away from the mat as you grow long.",
+        "Return to vertical and reverse — this time forward fold over the legs.",
+        "Switch sides.",
+      ],
+      avoid: ["Collapsing the bottom side.", "Loss of length — bend, don't compress.", "Sit-bone lifting."],
+      modifications: ["Sit on a folded towel.", "Arm to elbow on the mat instead of palm."],
+      reps: "3 each side",
+    },
+
+    "M.36": {
+      summary: "One-arm side plank with hip lift — from a side-lying base, press up to side-bend.",
+      setup: "Side-lying, bottom forearm or hand on the mat directly under the shoulder, legs stacked long.",
+      breath: "Inhale to lift · exhale to side-bend.",
+      execution: [
+        "Press up to a side plank, top arm long overhead.",
+        "From the plank, lift the hips higher in a side bend.",
+        "Lower with control.",
+      ],
+      avoid: ["Hip sag.", "Shoulder shrug into the bottom shoulder.", "Loss of midline."],
+      modifications: ["Bottom knee on the mat.", "Shorter dwell time."],
+      reps: "3 each side",
+    },
+
+    "M.37": {
+      summary: "Snake (extension) and Twist (rotation) — combined classical extension/rotation flow.",
+      setup: "From a side-bend prep, transition to plank, then to a reverse twist.",
+      breath: "Match breath to phases.",
+      execution: [
+        "From a side-arm plank, lower into a long twist with the chest open.",
+        "Press up and around to extension (the snake).",
+        "Reverse on the other side.",
+      ],
+      avoid: ["Loss of midline.", "Wrist strain.", "Forced rotation."],
+      modifications: ["Knees down.", "Smaller transitions."],
+      reps: "3 each side",
+    },
+
+    "M.38": {
+      summary: "The boomerang — closing of the practice. Roll-over, teaser, and forward fold flow.",
+      setup: "Long sit, legs crossed at the ankles. Hands by the hips.",
+      breath: "Long, smooth — match the flow.",
+      execution: [
+        "Roll back into the inversion, legs overhead.",
+        "Switch the leg cross at the top.",
+        "Roll up to a teaser, then fold forward over the legs.",
+        "Hands sweep behind, around, and rest on the legs in the forward fold.",
+      ],
+      avoid: ["Loss of articulation.", "Cervical loading."],
+      modifications: ["Skip the inversion phase. Teaser only."],
+      reps: "3 reps",
+    },
+
+    "M.39": {
+      summary: "The seal — closing balance. Like Rolling Like a Ball but hands grip ankles from inside.",
+      setup: "Seated balance, knees apart, hands threaded through and gripping outside ankles.",
+      breath: "Inhale to roll back · exhale to roll up.",
+      execution: [
+        "Clap the heels together at the top three times.",
+        "Roll back to the tips of the shoulders.",
+        "Roll up to balance — clap heels three times.",
+      ],
+      avoid: ["Cervical roll-onto.", "Throwing the legs."],
+      modifications: ["No claps.", "Smaller range."],
+      reps: "6 reps",
+    },
+
+    "M.40": {
+      summary: "Closing strength. Walk hands out to plank, drop to push-ups, walk back to standing.",
+      setup: "Standing tall, feet together.",
+      breath: "Match breath to phases.",
+      execution: [
+        "Roll down through the spine to walk the hands out to a plank.",
+        "Three push-ups maintaining a long line.",
+        "Walk the hands back, roll up through the spine.",
+      ],
+      avoid: ["Sagging through the plank.", "Wrist or shoulder strain.", "Speed."],
+      modifications: ["Knees down for the push-ups.", "Skip push-ups."],
+      reps: "3 sets of 3 push-ups",
+    },
+
+    // ════════ REFORMER — selected key exercises ════════
+
+    "R.01": {
+      summary: "Reformer footwork on toes — pressing the carriage out from the footbar with parallel narrow stance.",
+      setup: "Supine on the carriage. Feet on the footbar in 'pilates V' or parallel — toes high. Springs typically heavy (3–4 reds for adults).",
+      breath: "Inhale to press out · exhale to return.",
+      execution: [
+        "Press the carriage out by extending the legs — heels lift slightly higher.",
+        "Pelvis remains neutral, lumbar long.",
+        "Return with the same control — knees track over the toes.",
+      ],
+      avoid: ["Bouncing off the springs.", "Locking the knees.", "Pelvic tilt at full extension."],
+      modifications: ["Lighter spring load.", "Shorter range."],
+      reps: "10 reps",
+    },
+
+    "R.05": {
+      summary: "Reformer Hundred — head and shoulders curl into the strap pull, legs at table-top or extended.",
+      setup: "Supine, hands in straps, head and shoulders curled. Legs to table-top or extended.",
+      breath: "Inhale 5 pumps · exhale 5 pumps.",
+      execution: [
+        "Pull the straps down toward the hips and pump the arms small and crisp.",
+        "Sustain the curl — head doesn't bob with breath.",
+        "Pump from the shoulders, not the elbows.",
+      ],
+      avoid: ["Tension in the neck.", "Elbow flexion as you fatigue.", "Lumbar arching."],
+      modifications: ["Knees bent at table-top.", "Head down."],
+      reps: "100 beats",
+    },
+
+    // ════════ Default fallback for any exercise without an explicit entry ════════
+  };
+
+  // For exercises without explicit data, synthesize a reasonable detail
+  // based on the exercise metadata in EXERCISES.
+  function buildDefault(ex) {
+    const apparatus = ex.apparatus;
+    const focus = ex.focus.toLowerCase();
+    const isMat = apparatus === "Mat";
+    const isReformer = apparatus === "Reformer";
+    const isChair = apparatus === "Wunda Chair";
+    const isCadillac = apparatus === "Cadillac";
+
+    return {
+      summary: `Classical ${apparatus} exercise — ${ex.focus.toLowerCase()}. Recruits ${ex.muscles.length > 1 ? "primary" : "the"} musculature: ${ex.muscles.slice(0,3).join(", ")}. ${ex.level} level, classical sequence position ${ex.order}.`,
+      setup: isReformer
+        ? "Set spring load per teacher prescription. Establish neutral pelvis on the carriage; check footbar height and headrest position before springs."
+        : isChair
+        ? "Establish the spring load and pedal position per teacher prescription. Initial set-up determines the entire load profile of the exercise."
+        : isCadillac
+        ? "Set the spring or push-through bar configuration per teacher prescription. Confirm safety chain attachment before loading."
+        : "Mat in long position. Establish neutral pelvis and ribs over hips before initiating.",
+      breath: focus.includes("articulation") || focus.includes("rotation")
+        ? "Inhale to set up · exhale on the load phase to recruit deep abdominals."
+        : focus.includes("extension")
+        ? "Inhale to lengthen · exhale to extend, ribs heavy."
+        : "Match breath to movement phase — exhale on the work, inhale on the recovery.",
+      execution: [
+        `Initiate from the powerhouse — ${ex.muscles[0]?.replace(/_/g, " ") || "abdominals"} engage first.`,
+        `Maintain spinal alignment appropriate to the position (${focus}).`,
+        `Move with control through the full prescribed range.`,
+        `Return with equal eccentric quality — never rush the recovery.`,
+      ],
+      avoid: [
+        "Loss of pelvic neutral.",
+        "Speed substituting for control.",
+        "Compensation through the dominant pattern (often hip flexors or upper trapezius).",
+      ],
+      modifications: [
+        "Reduce range until alignment is reliable.",
+        "Lighter load (Reformer/Chair/Cadillac) or use props (Mat).",
+        "Build prerequisite strength in simpler exercises in the same group before loading this one.",
+      ],
+      reps: ex.level === "Basic" ? "8–10 reps" : ex.level === "Intermediate" ? "6–8 reps" : "3–5 reps",
+    };
+  }
+
+  // Public API: get detail for any exercise by id, returning explicit + computed fields.
+  function get(id) {
+    const ex = window.PilatesAnatomy.EXERCISES.find(e => e.id === id);
+    if (!ex) return null;
+    const d = D[id] || buildDefault(ex);
+    return {
+      id: ex.id,
+      name: ex.name,
+      apparatus: ex.apparatus,
+      level: ex.level,
+      duration: ex.duration,
+      focus: ex.focus,
+      order: ex.order,
+      muscles: ex.muscles,
+      ...d,
+    };
+  }
+
+  window.PilatesExerciseDetail = { get, raw: D };
+
+})();
+
+// STOTT PILATES detail entries — extends window.PilatesExerciseDetail.raw
+// Provides setup/breath/execution/focus for the 84 STOTT exercises.
+
+(function() {
+  if (!window.PilatesExerciseDetail) return;
+  const D = window.PilatesExerciseDetail.raw;
+
+  const safety = "Sub-maximal engagement. Quality over quantity. Reduce range before reducing alignment.";
+
+  // ════════ 18 BASIC PRINCIPLES ════════
+  Object.assign(D, {
+    "B.01": {
+      summary: "The starting point. Observe the natural breath cycle without altering it — establish proprioceptive awareness before any cueing.",
+      setup: "Supine, knees bent, feet flat on the mat. Arms by sides, palms down.",
+      breath: "Natural breath — no manipulation.",
+      execution: [
+        "Notice the movement of breath through the belly, chest, and ribs.",
+        "Observe which areas move first, last, or not at all.",
+        "Do not impose a pattern — just witness.",
+      ],
+      avoid: ["Forcing the breath into a pre-conceived pattern."],
+      modifications: ["Place a hand on belly and one on chest to feel the path of breath."],
+      reps: "60–90 seconds",
+      origin: "STOTT PILATES · Breathing Principle",
+    },
+    "B.02": {
+      summary: "Three-dimensional rib expansion in a forward-flexed position. Trains posterior and lateral rib breathing.",
+      setup: "Seated on sit-bones, trunk gently flexed forward over the legs.",
+      breath: "Inhale — expand the ribs out the back and sides. Exhale through pursed lips, ribs funnel in.",
+      execution: [
+        "Inhale into the back and lateral aspect of the ribcage.",
+        "Feel the spine widen between the shoulder blades.",
+        "Exhale slowly through softly pursed lips, drawing ribs together.",
+      ],
+      avoid: ["Letting belly distend forward.", "Holding the breath."],
+      modifications: ["Sit elevated on a cushion if hamstrings are tight."],
+      reps: "8–10 breath cycles",
+      origin: "STOTT PILATES · 3D Breathing in Flexion",
+    },
+    "B.03": {
+      summary: "Lateral rib cage breathing in supine — directs breath into the lateral and lower lobes of the lungs.",
+      setup: "Supine, knees bent, shoulders and neck relaxed.",
+      breath: "Inhale — ribs expand sideways and forward. Exhale — ribs return to neutral.",
+      execution: [
+        "Place hands on the lateral ribs.",
+        "Inhale through the nose, feeling the ribs widen under the hands.",
+        "Exhale through the mouth, hands track the ribs returning home.",
+      ],
+      avoid: ["Belly breathing.", "Lifting the chest."],
+      modifications: ["Use a long resistance band wrapped around the lower ribs for tactile feedback."],
+      reps: "10 breath cycles",
+      origin: "STOTT PILATES · Bellows Breathing",
+    },
+    "B.04": {
+      summary: "Submaximal engagement of pelvic floor muscles, coordinated with breath.",
+      setup: "Seated tall on sit-bones, pelvis neutral.",
+      breath: "Inhale to prepare. Exhale — gently engage pelvic floor (≈30% effort).",
+      execution: [
+        "Imagine lifting the pelvic floor toward the navel.",
+        "Hold the engagement during exhale.",
+        "Release on inhale, returning to neutral tone.",
+      ],
+      avoid: ["Maximal contraction.", "Gripping glutes or inner thighs."],
+      modifications: ["Begin lying supine if seated coordination is hard."],
+      reps: "8 reps × 5 sec hold",
+      origin: "STOTT PILATES · Inner Unit Activation",
+    },
+    "B.05": {
+      summary: "Transversus abdominis engagement — the deep corset that braces the spine.",
+      setup: "Supine, knees bent. Place fingertips on the ASIS (front of pelvis), one inch medially and inferiorly.",
+      breath: "Inhale to prepare. Exhale — engage deep abs without moving the spine.",
+      execution: [
+        "Without moving the pelvis, draw the lower belly back toward the spine.",
+        "Feel a gentle tension under the fingers — that is TVA.",
+        "Do not let the belly dome upward (rectus dominance) or hollow excessively.",
+      ],
+      avoid: ["Posterior tilt of pelvis.", "Bracing through rectus abdominis.", "Holding the breath."],
+      modifications: ["Cue: 'imagine pulling your hip bones toward each other.'"],
+      reps: "8–10 reps · 5 sec hold",
+      origin: "STOTT PILATES · TVA Recruitment",
+    },
+    "B.06": {
+      summary: "Integration of breath with TVA and oblique engagement — the full inner-and-outer-unit sequence.",
+      setup: "Supine, arms by sides.",
+      breath: "Inhale through nose · exhale through mouth.",
+      execution: [
+        "Inhale: expand the ribs three-dimensionally (lateral, posterior, anterior).",
+        "Exhale: engage TVA first, then layer in obliques.",
+        "Maintain neutral spine throughout — no posterior tilt.",
+      ],
+      avoid: ["Pelvic tilt as a substitute for ab engagement."],
+      modifications: ["Hand on belly to monitor for outward doming."],
+      reps: "10 cycles",
+      origin: "STOTT PILATES · Inner+Outer Unit Coordination",
+    },
+    "B.07": {
+      summary: "Pelvic tilting in supine — finds the available range and identifies true neutral.",
+      setup: "Supine, knees bent, feet flat hip-width.",
+      breath: "Natural.",
+      execution: [
+        "Tilt the pelvis anteriorly — low back arches off mat.",
+        "Tilt posteriorly — low back imprints into mat.",
+        "Find the midpoint where the ASIS and pubic bone are level: neutral.",
+      ],
+      avoid: ["Forcing range that the lumbar cannot offer."],
+      modifications: ["Small, slow ROM if low back is sensitive."],
+      reps: "8–10 reps",
+      origin: "STOTT PILATES · Pelvic Awareness",
+    },
+    "B.08": {
+      summary: "Active transition between neutral and imprinted pelvic positions — taught for load-dependent stability choices.",
+      setup: "Supine in neutral pelvis.",
+      breath: "Exhale to imprint · inhale to return to neutral.",
+      execution: [
+        "Exhale: oblique engagement narrows the distance between ribs and pelvis.",
+        "Low back lengthens against the mat (imprint, NOT posterior tilt by glutes).",
+        "Inhale: release back to neutral.",
+      ],
+      avoid: ["Gluteal squeeze instead of abdominal engagement."],
+      modifications: ["Imprint only — train one direction at a time."],
+      reps: "8–10 reps",
+      origin: "STOTT PILATES · Lumbo-pelvic Stability",
+    },
+    "B.09": {
+      summary: "Single-leg slide while maintaining lumbo-pelvic stability — a stability-vs-mobility classic.",
+      setup: "Supine, imprint. Knees bent, feet flat.",
+      breath: "Exhale to slide the leg out · inhale to return.",
+      execution: [
+        "Exhale: slide one heel along the mat, lengthening the leg without losing imprint.",
+        "Inhale: return the leg with the same control.",
+        "Alternate sides without disturbing the pelvis.",
+      ],
+      avoid: ["Pelvic rotation.", "Hip-flexor gripping."],
+      modifications: ["Shorten the slide if the pelvis begins to shift."],
+      reps: "8 reps per side",
+      origin: "STOTT PILATES · Pelvic Placement",
+    },
+    "B.10": {
+      summary: "Single-leg lift to tabletop — open-chain stability under increased lever load.",
+      setup: "Supine, imprint, knees bent.",
+      breath: "Exhale to float the leg · inhale to lower.",
+      execution: [
+        "Exhale: float one foot to tabletop (90° hip and knee).",
+        "Maintain TVA engagement — belly does not pop.",
+        "Inhale: lower the foot with control.",
+      ],
+      avoid: ["Lower abdominal doming.", "Loss of imprint."],
+      modifications: ["Keep the foot light on the mat as a partial lift."],
+      reps: "6–8 reps per side",
+      origin: "STOTT PILATES · Open Kinetic Chain",
+    },
+    "B.11": {
+      summary: "Arm raises in supine — trains thoracic and rib control as the lever loads.",
+      setup: "Supine, neutral pelvis. Arms reach to the ceiling.",
+      breath: "Exhale to take arms overhead · inhale to return.",
+      execution: [
+        "Exhale: arms travel overhead only as far as ribs stay anchored.",
+        "If ribs lift, that is your ROM endpoint — stop there.",
+        "Inhale: return arms to vertical with control.",
+      ],
+      avoid: ["Rib flare.", "Low back arching."],
+      modifications: ["Smaller arc; one arm at a time."],
+      reps: "8 reps",
+      origin: "STOTT PILATES · Rib Cage Placement",
+    },
+    "B.12": {
+      summary: "Scapular protraction and retraction — trains glide of the scapula on the thoracic wall.",
+      setup: "Supine or seated, arms reach straight forward at shoulder height.",
+      breath: "Inhale to protract · exhale to retract.",
+      execution: [
+        "Inhale: reach the arms forward — scapulae spread away from spine.",
+        "Exhale: draw scapulae down and toward midline.",
+        "Both motions are pure glide — no shoulder hike.",
+      ],
+      avoid: ["Elevation of the upper trapezius.", "Arm bending."],
+      modifications: ["Use a small dowel between hands for tactile reference."],
+      reps: "8–10 reps",
+      origin: "STOTT PILATES · Scapular Mobility",
+    },
+    "B.13": {
+      summary: "Scapular elevation and depression — releases the upper trap and re-trains lower trap.",
+      setup: "Supine, arms by sides.",
+      breath: "Inhale to lift · exhale to depress.",
+      execution: [
+        "Inhale: slide shoulders toward the ears.",
+        "Exhale: V-shape depression — scapulae glide down and slightly together.",
+        "End in long-necked, low-shouldered posture.",
+      ],
+      avoid: ["Overactivating upper trap on the lift.", "Pinching scapulae together (retraction, not depression)."],
+      modifications: ["Practice depression only if elevation cues tension."],
+      reps: "8–10 reps",
+      origin: "STOTT PILATES · Upper Trap Release",
+    },
+    "B.14": {
+      summary: "Arm scissors — sagittal-plane scapular and ribcage control with opposing arm movement.",
+      setup: "Supine, arms reaching to the ceiling.",
+      breath: "Exhale to scissor.",
+      execution: [
+        "Exhale: one arm reaches overhead, the other reaches toward hip.",
+        "Scapulae remain anchored on the rib cage.",
+        "Switch with control — no jerking, no rib lift.",
+      ],
+      avoid: ["Rib flare with overhead arm.", "Shoulder hike."],
+      modifications: ["Reduce range until ribs stay heavy."],
+      reps: "8 reps per side",
+      origin: "STOTT PILATES · Scapular Stability",
+    },
+    "B.15": {
+      summary: "Full-range arm circles — explore glenohumeral mobility while keeping scapula and ribcage organized.",
+      setup: "Supine, arms by sides.",
+      breath: "Inhale to take arms up and over · exhale to circle around to sides.",
+      execution: [
+        "Inhale: arms travel up overhead.",
+        "Exhale: continue the arc out to the sides and back to start.",
+        "Maintain scapular and rib placement throughout.",
+      ],
+      avoid: ["Lifting the ribcage to gain range.", "Forcing past restricted shoulders."],
+      modifications: ["Shorten the arc; bend elbows if shoulder ROM is limited."],
+      reps: "6 reps each direction",
+      origin: "STOTT PILATES · Shoulder ROM",
+    },
+    "B.16": {
+      summary: "Cranio-vertebral flexion — nodding from the top two cervical joints. Preparation for any flexion of the spine.",
+      setup: "Supine, neutral cervical curve.",
+      breath: "Inhale to prepare · exhale to nod.",
+      execution: [
+        "Exhale: small nod — chin moves toward the throat (NOT chin to chest).",
+        "Sensation of length at the back of the neck.",
+        "Inhale: return to neutral.",
+      ],
+      avoid: ["Pressing the head down.", "Shortening the back of the neck."],
+      modifications: ["Tiny ROM is correct — this is a precision skill."],
+      reps: "8–10 reps",
+      origin: "STOTT PILATES · Head & Cervical Placement",
+    },
+    "B.17": {
+      summary: "Modified abdominal preparation — head nod into thoracic flexion using the abs, not the neck.",
+      setup: "Supine, hands supporting the head, elbows wide.",
+      breath: "Exhale to curl up · inhale to hold · exhale to lower.",
+      execution: [
+        "Begin with a cranio-vertebral nod (B.16).",
+        "Exhale: peel the head, neck, and tops of shoulders off the mat using the abs.",
+        "Inhale: hold the curl. Exhale: lower with control.",
+      ],
+      avoid: ["Pulling on the back of the head.", "Leading with the chin."],
+      modifications: ["Hands supporting the head; smaller ROM if neck strains."],
+      reps: "6–8 reps",
+      origin: "STOTT PILATES · Modified Ab Prep",
+    },
+    "B.18": {
+      summary: "Prone thoracic extension — lengthen the front of the body and load the spinal extensors without compressing the neck.",
+      setup: "Prone, hands beside shoulders, forehead resting on a pad.",
+      breath: "Exhale to extend · inhale to hold.",
+      execution: [
+        "Exhale: slide scapulae down the back, then lift the chest into thoracic extension.",
+        "Gaze stays toward the mat — cervical spine in neutral.",
+        "Inhale: hold. Exhale: lower with the same articulation in reverse.",
+      ],
+      avoid: ["Cervical hyperextension (head tipping back).", "Gripping the low back."],
+      modifications: ["Smaller ROM; lift from the sternum, not the head."],
+      reps: "6 reps",
+      origin: "STOTT PILATES · Thoracic Extension Prep",
+    },
+  });
+
+  // ════════ 66 STOTT REFORMER ════════
+  const R = {
+    "SR.01": ["Carriage in. Toes apart on the footbar, heels touching. Knees out in lateral rotation.",
+              "Exhale to push out · inhale to return.",
+              "Push out — extend the legs squeezing the heels together. Heels stay glued through the entire return.",
+              "Knee tracking over second toe (vastus medialis bias)."],
+    "SR.02": ["Carriage in. Toes wrap the footbar, legs parallel and together.",
+              "Exhale to push out · inhale to return.",
+              "Push out keeping heels still in space — they do not chase the bar. Strong arch engagement.",
+              "Foot arch and adductors."],
+    "SR.03": ["Heels on the bar, legs parallel and zipped.",
+              "Exhale to push out · inhale to return.",
+              "Push out with flexed ankles — feel the heel driving forward. Hamstrings and quads co-contract.",
+              "Posterior chain + quadriceps."],
+    "SR.04": ["Toes on the bar, heels lifted high in plantarflexion.",
+              "Exhale to push out · inhale to return.",
+              "Push out maintaining heel height. Weight distributed evenly across the metatarsals.",
+              "Ankle stability."],
+    "SR.05": ["3–4 springs. Toes on bar, legs extended in plantarflexion.",
+              "Inhale to lower the heels under the bar · exhale to lift to plantarflexion.",
+              "From extended-leg position, articulate the heels below the bar line then press up.",
+              "Gastrocnemius and ankle ROM."],
+    "SR.06": ["Heels on the bar, parallel, hip-width.",
+              "Exhale to push out · inhale to return.",
+              "Push out in wide parallel stance. Pelvis stays level.",
+              "Wide-base pelvic stability."],
+    "SR.07": ["Heels at the corners of the bar, legs externally rotated from the hip.",
+              "Exhale to push out · inhale to return.",
+              "Push out maintaining lateral rotation through the femur. Rotation comes from the hip, not the knee.",
+              "Deep hip external rotators."],
+    "SR.08": ["Heels on the bar, knees touching, legs internally rotated.",
+              "Exhale to push out · inhale to return.",
+              "Push out maintaining medial rotation. Knees stay close as the legs extend.",
+              "Medial hamstrings + TFL."],
+    "SR.09": ["One foot on the bar, other leg in tabletop. 2–3 springs.",
+              "Inhale to push out · exhale to return.",
+              "Press the working leg straight. The free leg stays still in tabletop — pelvis remains square.",
+              "Single-leg pelvic stability."],
+    "SR.10": ["One foot on the bar (supporting), gesture leg drawing circles. 2–3 springs.",
+              "Inhale to extend the supporting leg · exhale to return as the gesture leg cycles.",
+              "Alternate legs in a bicycle pattern — coordinate the press with the circular gesture.",
+              "Coordination + stability."],
+    "SR.11": ["One heel on the bar, other leg extended above the bar.",
+              "Inhale to push out · exhale to return.",
+              "Single-heel press — the lifted leg stays motionless. Pelvic level is the watchpoint.",
+              "Unilateral quadriceps strength."],
+
+    "SR.12": ["2–3 springs. Imprint pelvis, legs tabletop, hands gripping the carriage straps.",
+              "Inhale 5 counts · exhale 5 counts. 10 sets = 100 beats.",
+              "Curl up into thoracic flexion, extend legs to 45°, pump the arms vigorously while breathing.",
+              "Abdominal endurance + scapular stability."],
+    "SR.13": ["Supine, feet in straps, legs parallel.",
+              "Exhale to extend · inhale to return.",
+              "Extend the legs to 45° against strap resistance. Imprint stays steady.",
+              "Inner unit vs strap pull."],
+    "SR.14": ["Supine, feet in straps, heels together (laterally rotated).",
+              "Exhale to extend · inhale to return.",
+              "Extend the legs in lateral rotation. Adductors actively engage on return.",
+              "Lateral rotation under load."],
+    "SR.15": ["Supine, feet in straps, knees and feet together (medially rotated).",
+              "Exhale to extend · inhale to return.",
+              "Extend the legs in medial rotation. Knees stay close.",
+              "Medial rotators."],
+    "SR.16": ["Supine, feet in straps, legs straight at 45°.",
+              "Inhale to lift toward ceiling · exhale to lower to 45°.",
+              "Lift the legs toward the ceiling (hinge from hip) and lower with abdominal resistance.",
+              "Hamstring length + abdominal brace."],
+    "SR.17": ["Supine, feet in straps, legs straight in lateral rotation.",
+              "Inhale to lift · exhale to lower.",
+              "Lift and lower the legs maintaining external rotation throughout.",
+              "Glutes + adductors."],
+    "SR.18": ["Supine, feet in straps, legs extended.",
+              "Exhale to abduct · inhale to adduct.",
+              "Open the legs against strap pull, then close with control. Eccentric on the way in.",
+              "Adductor eccentric control."],
+    "SR.19": ["2 springs. Supine, feet in straps, legs straight to ceiling.",
+              "Inhale to lift legs · exhale to imprint.",
+              "Lift legs to vertical and tilt the pelvis lightly. Prep for articulation.",
+              "Spinal articulation preparation."],
+    "SR.20": ["Supine, feet in straps, arms by sides.",
+              "Inhale to lift legs · exhale to roll up · inhale to bend knees · exhale to articulate down.",
+              "Lift legs overhead, roll the pelvis off the mat, bend knees toward shoulders, then articulate the spine back down vertebra by vertebra.",
+              "Full spinal articulation."],
+
+    "SR.21": ["1–2 springs. Supine, legs tabletop, hands gripping straps, elbows resting on mat.",
+              "Exhale to extend · inhale to return.",
+              "Extend the arms by the sides, pressing the straps toward the mat. Elbows do not lift.",
+              "Triceps + scapular stability."],
+    "SR.22": ["Supine, arms reaching to the ceiling, straps in hands.",
+              "Exhale to press · inhale to return.",
+              "Press the arms straight down toward the mat. Latissimus engages.",
+              "Latissimus dorsi pull-down."],
+    "SR.23": ["Supine, arms at a 45° angle from the body.",
+              "Exhale to press · inhale to return.",
+              "Press the arms diagonally toward the hips. Ribs do not flare.",
+              "Diagonal shoulder adduction."],
+    "SR.24": ["Supine, arms open out to the sides at shoulder height.",
+              "Exhale to adduct · inhale to return.",
+              "Sweep the arms across the body toward each other (hug-a-tree shape).",
+              "Pectoral adduction + core."],
+    "SR.25": ["Supine, arms reaching to ceiling.",
+              "Inhale to lift/open · exhale to press/close.",
+              "Trace full circles with the arms in both directions. Maintain scapular placement.",
+              "Shoulder mobility."],
+
+    "SR.26": ["1–2 springs. Sitting facing the pulleys, legs extended, straps in hands.",
+              "Exhale to pull back · inhale to return.",
+              "Draw both arms straight back along the sides of the body. Shoulders glide down and back.",
+              "Shoulder retraction."],
+    "SR.27": ["Sitting facing pulleys, elbows at shoulder height.",
+              "Exhale to open · inhale to return.",
+              "Pull the elbows out to the sides — arms parallel to floor, scapulae anchor.",
+              "Posterior deltoid + rhomboids."],
+    "SR.28": ["Sitting facing pulleys, arms angled at 45° from the body.",
+              "Exhale to pull back · inhale to return.",
+              "Pull both arms back in the diagonal plane — wide reach behind the body.",
+              "Scapulo-thoracic stability."],
+    "SR.29": ["Sitting facing pulleys, arms extended forward.",
+              "Exhale to curl · inhale to return.",
+              "Bend the elbows, drawing the hands toward the ears. Upper arms stay still.",
+              "Biceps + upright posture."],
+    "SR.30": ["Sitting facing pulleys, elbows bent behind the body.",
+              "Exhale to extend · inhale to return.",
+              "Straighten the arms behind the torso — upper arms motionless.",
+              "Triceps in sitting."],
+    "SR.31": ["Sitting facing pulleys, arms extended forward.",
+              "Exhale to roll · inhale to hold · exhale to fold · inhale to restack.",
+              "Roll the pelvis into a C-curve, drawing hands toward the chest, then fold and unfold the spine.",
+              "Articulation + pelvic control."],
+    "SR.32": ["Hold the roll-down C-curve position.",
+              "Exhale to curl · inhale to extend.",
+              "Maintain the C-curve while performing biceps curls against the strap.",
+              "Abdominal endurance + biceps."],
+    "SR.33": ["Hold the roll-down C-curve position.",
+              "Exhale to rotate · inhale to center.",
+              "Rotate the torso to one side, extending one arm out. Return to center, repeat to the other side.",
+              "Rotation under ab load."],
+
+    "SR.34": ["1/2–1 spring. Sitting sideways to the pulleys, near-hand on the strap, elbow at 90°.",
+              "Exhale to rotate in · inhale to return.",
+              "Rotate the forearm across the body keeping the elbow anchored at the waist.",
+              "Internal rotators (subscapularis)."],
+    "SR.35": ["Sitting sideways to the pulleys, far-hand on the strap, elbow at 90°.",
+              "Exhale to rotate out · inhale to return.",
+              "Rotate the forearm away from the body, elbow at waist.",
+              "External rotators (infraspinatus, teres minor)."],
+    "SR.36": ["Sitting sideways, near-hand on strap, arm abducted out to the side.",
+              "Exhale to adduct · inhale to return.",
+              "Pull the arm down toward midline of the body.",
+              "Shoulder adduction (pec major, lat)."],
+    "SR.37": ["Sitting sideways, far-hand on strap, arm crossed over body.",
+              "Exhale to abduct · inhale to return.",
+              "Pull the arm out away from the body to shoulder height.",
+              "Deltoid + serratus."],
+    "SR.38": ["Sitting sideways, both hands on the same strap.",
+              "Exhale to rotate · inhale to return.",
+              "Rotate the trunk away from the pulley — pelvis stays anchored.",
+              "Spinal spiral rotation."],
+
+    "SR.39": ["1–2 springs. Sitting facing the footbar, legs extended, hands holding straps at hips.",
+              "Exhale to extend forward · inhale to return.",
+              "Extend the arms straight forward and lift up to shoulder height.",
+              "Serratus + postural endurance."],
+    "SR.40": ["Sitting facing the footbar, arms in a wide circle.",
+              "Exhale to close · inhale to open.",
+              "Draw the hands together at the front — like hugging a tree — then open back.",
+              "Rib stability + horizontal adduction."],
+    "SR.41": ["Sitting facing the footbar, elbows bent at the sides, palms up.",
+              "Exhale through the three-part movement · inhale to return.",
+              "Extend forward, sweep out wide, fold back in — a continuous flowing phrase.",
+              "Movement flow."],
+
+    "SR.42": ["2–3 springs. Sitting on the carriage in a C-curve, feet on the bar, hands on the bar.",
+              "Exhale to press out · inhale to return.",
+              "Initiate from deep abs — press the carriage out a short distance.",
+              "Deep abdominal initiation."],
+    "SR.43": ["Sitting in C-curve, hands on the carriage beside the hips, feet on the bar.",
+              "Inhale to extend / drop heels / lift heels · exhale to return.",
+              "Press out, lower the heels under the bar, lift back to relevé, then return.",
+              "C-curve stability under spring recoil."],
+    "SR.44": ["Sitting upright (flat back), hands holding the shoulder rests, feet on the bar.",
+              "Inhale to extend / drop heels / lift heels · exhale to return.",
+              "Same three-phase movement as Round Back but in an upright, flat-back posture.",
+              "Spinal extensor + abdominal stability."],
+
+    "SR.45": ["1/2–1 spring. Prone on the Box, head toward pulleys, arms straight down.",
+              "Inhale to extend · exhale to pull arms back.",
+              "Lift the chest into extension and pull both arms back along the sides of the body.",
+              "Thoracic extension + posterior chain on Box."],
+    "SR.46": ["Prone on Box, arms angled out to the sides.",
+              "Inhale to extend · exhale to draw arms to hips.",
+              "Lift chest, then draw the arms from a wide position toward the hips.",
+              "Mid- and upper-back integration."],
+    "SR.47": ["Prone on Box, elbows bent at the sides.",
+              "Exhale to extend back · inhale to return.",
+              "Extend the arms back behind the body — torso stays still and parallel to the floor.",
+              "Prone stability + triceps."],
+
+    "SR.48": ["2 springs, footstraps on. Sitting in C-curve in middle of the Box.",
+              "Exhale to roll · inhale to arms up · exhale to fold · inhale to upright.",
+              "Roll the pelvis into deeper C-curve, reach arms overhead, fold over the legs, restack to upright.",
+              "Articulation + abdominal endurance."],
+    "SR.49": ["Sitting upright on Box, pole held overhead.",
+              "Exhale to hinge back · inhale to hold · exhale to return.",
+              "Hinge the whole spine backward in one straight line — no curving.",
+              "Spinal extensor + abdominal stability."],
+    "SR.50": ["Sitting upright on Box, arms open out to the sides at shoulder height.",
+              "Exhale to twist (3-phase) · inhale to center.",
+              "Rotate the spine side to side, maintaining height through the crown of the head.",
+              "Axial rotation."],
+    "SR.51": ["Sitting upright on Box, one leg lifted, hands holding the leg.",
+              "Inhale to extend · exhale to articulate down the leg.",
+              "Extend the leg, then walk the hands down the leg as the spine articulates back over the Box.",
+              "Hamstring length + pelvic control."],
+
+    "SR.52": ["1–2 springs. Standing on the carriage, hands on the bar — flat back in a forward hinge with hips behind heels.",
+              "Inhale to push out · exhale to draw in.",
+              "Carriage moves out from the hips (NOT the spine), and is drawn back with the abdominals.",
+              "Hip-spine dissociation."],
+    "SR.53": ["Standing on the carriage as in Round Back, but with a flat-back posture.",
+              "Inhale to push · exhale to return.",
+              "Push and return with the spine in long, flat extension.",
+              "Flat-back hamstring stretch."],
+    "SR.54": ["1 spring. Sitting sideways on the carriage, legs folded, near-hand on bar.",
+              "Inhale to side-bend · exhale to push the carriage out.",
+              "Side-bend toward the bar while pushing the carriage out — lateral length through the side body.",
+              "Coronal-plane mobility."],
+    "SR.55": ["2 springs. Supine, feet in straps, legs parallel.",
+              "Inhale to lift/open · exhale to rotate down/close.",
+              "Draw both legs in full circles in the parallel position.",
+              "Hip circumduction."],
+    "SR.56": ["Supine, feet in straps, legs in lateral rotation.",
+              "Inhale to lift/open · exhale to rotate down/close.",
+              "Draw the circles wider in lateral rotation. Pelvis remains stable.",
+              "Open-hip circumduction."],
+    "SR.57": ["Supine, feet in straps, legs in medial rotation.",
+              "Inhale to lift/open · exhale to rotate down/close.",
+              "Draw smaller, tighter circles in medial rotation.",
+              "Medial-rotation control."],
+    "SR.58": ["2 springs. Kneeling on the carriage, hands on the bar, sit-bones on heels.",
+              "Exhale to round · inhale to return.",
+              "Tilt the pelvis back into a C-curve and return to neutral. Prep for the full Knee Stretch series.",
+              "Lumbar articulation from kneeling."],
+    "SR.59": ["Kneeling on the carriage in a C-curve, hands on the bar.",
+              "Inhale to push the carriage out · exhale to return.",
+              "Press the carriage out with the legs, return drawing in with abs. Knees may be lifted or on carriage.",
+              "C-curve stability under recoil."],
+    "SR.60": ["Kneeling on the carriage, flat back.",
+              "Inhale to push out · exhale to return.",
+              "Maintain a flat, diagonal spine throughout the carriage movement.",
+              "Flat-back quad + abdominal work."],
+    "SR.61": ["2–3 springs. Supine, toes on the footbar, legs extended.",
+              "Exhale to drop one heel · inhale to alternate.",
+              "Alternate dropping and lifting the heels in a running rhythm — the carriage stays still.",
+              "Ankle mobility + leg coordination."],
+    "SR.62": ["2–3 springs. Supine, heels on the bar, legs extended.",
+              "Exhale to lift pelvis · inhale to press carriage out/return.",
+              "Lift the pelvis into a bridge and hold while pressing the carriage out and back.",
+              "Isometric hip extension + hamstrings."],
+    "SR.63": ["2–3 springs. Supine, heels on the bar.",
+              "Exhale to roll up · inhale to extend the carriage · exhale to return · inhale to roll down.",
+              "Articulate the spine up into a bridge, press the carriage out, draw it in, then roll the spine down.",
+              "Articulation + glute engagement."],
+    "SR.64": ["1–2 springs. Lunge position: one foot on the bar, the other knee on the carriage.",
+              "Exhale to press the carriage out · inhale to draw it in.",
+              "Press the carriage away — the back knee slides back, stretching the hip flexors of the kneeling leg.",
+              "Hip-flexor stretch + pelvic stability."],
+    "SR.65": ["1–2 springs. Standing straddled across the well and the carriage.",
+              "Exhale to abduct · inhale to adduct.",
+              "Push the carriage out to the side with one foot, return with adductor control.",
+              "Eccentric inner-thigh control."],
+    "SR.66": ["1/2–1 spring. Standing straddled across the well and the carriage.",
+              "Inhale to open · exhale to close.",
+              "Allow the carriage to drift out, then actively pull it back in against the spring.",
+              "Adductor strength against recoil."],
+  };
+
+  for (const [id, [setup, breath, exec, focus]] of Object.entries(R)) {
+    D[id] = {
+      summary: `STOTT Reformer · ${focus}. ${exec.split(".")[0]}.`,
+      setup,
+      breath,
+      execution: exec.split(/\.\s+(?=[A-Z])/).filter(Boolean).map(s => s.replace(/\.$/,"") + "."),
+      avoid: [
+        "Loss of pelvic neutral or imprint as appropriate to the exercise.",
+        "Compensating with upper trapezius or hip flexors.",
+        "Speed substituting for control on the recoil phase.",
+      ],
+      modifications: [
+        "Reduce spring load before reducing range.",
+        "Use head/sit-bone supports if alignment is hard to maintain.",
+        "Smaller ROM in early sessions; build precision before adding load.",
+      ],
+      reps: "8–10 reps",
+      origin: "STOTT PILATES Reformer Manual",
+    };
+  }
+})();
