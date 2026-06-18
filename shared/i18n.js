@@ -16,7 +16,6 @@
       "nav.anatomy": "Anatomy",
       "nav.posture": "Posture",
       "nav.encyclopedia": "Encyclopedia",
-      "nav.scoliosis": "Scoliosis",
       "nav.quiz": "Quiz",
       "nav.program": "Program",
       "nav.about": "About",
@@ -93,11 +92,6 @@
       "enc.empty": "· no exercises match · ",
       "enc.empty.reset": "reset →",
 
-      // Scoliosis section
-      "scoli.num": "§ 05 · Special Case",
-      "scoli.title.a": "Scoliosis",
-      "scoli.title.b": "protocol",
-      "scoli.meta": "Lehnert-Schroth · 3C / 4C · 5-phase Schroth-informed sequence",
 
       // Quiz section
       "quiz.num": "§ 07 · Examination",
@@ -135,9 +129,8 @@
       "coffee.head": "Buy me a coffee",
       "coffee.body": "pilates.exe is free, and always will be. If it has helped your practice or your teaching, a coffee keeps the late-night updates coming. Thank you — truly.",
       "coffee.meta": "PromptPay · Thai QR · scan with any banking app",
-      "membership.intro": "Sign up to unlock the members-only area — dive into the exercise encyclopedia with detailed cues, modifications and reference videos for every move; follow the scoliosis protocol; and use the program builder to drag-drop exercises into your own sequence and save it to your profile. Free forever — no credit card, no commitment.",
+      "membership.intro": "Sign up to unlock the members-only area — dive into the exercise encyclopedia with detailed cues, modifications and reference videos for every move; and use the program builder to drag-drop exercises into your own sequence and save it to your profile. Free forever — no credit card, no commitment.",
       "membership.feature.encyclopedia": "Exercise encyclopedia · cues, modifications & reference video for 112 exercises",
-      "membership.feature.scoliosis": "Scoliosis protocol · 5 phases · Schroth-informed sequence",
       "membership.feature.program": "Build a program · drag & drop · save to your profile",
       "membership.feature.anatomy": "Full anatomy module · 43 muscle groups · 2 layers",
       "membership.feature.posture": "Posture & movement assessment · 4 archetypes",
@@ -173,7 +166,6 @@
       "footer.link.encyclopedia": "Encyclopedia",
       "footer.link.posture": "Posture & movement",
       "footer.link.method": "The method",
-      "footer.link.scoliosis": "Scoliosis protocol",
       "footer.link.quiz": "Interactive quiz",
       "footer.link.about": "About",
       "footer.link.newsletter": "Newsletter",
@@ -267,7 +259,6 @@
       "lock.errortext": "Something went wrong unlocking this module.",
       "lock.retry": "Retry",
       "lock.title.encyclopedia": "The exercise encyclopedia",
-      "lock.title.scoliosis": "The scoliosis protocol",
 
       // About page
       "about.eyebrow": "About · The instructor",
@@ -321,8 +312,6 @@
       "about.cert.c1.d": "Finished within 1:54 hours.",
       "about.cert.c2.t": "International Yoga Conference",
       "about.cert.c2.d": "Participant · Yoga Vidya Gurukul (India).",
-      "about.cert.c3.t": "Scoliosis Intervention Training",
-      "about.cert.c3.d": "16-Hour Training — Optimizing Outcomes from Assessments to Exercise Progression · Synergy Pilates Studio.",
       "about.cert.c4.t": "Sound Healing Training",
       "about.cert.c4.d": "Crystal bowls and Tibetan bowls.",
       "about.cert.c5.t": "75-Hour Yoga Therapy & Ayurveda",
@@ -382,7 +371,6 @@
       "index.card.anatomy.desc": "An interactive plate of 43 muscle groups. Hover to identify, click to open the prescription — and toggle the layer for the deep core.",
       "index.card.posture.desc": "Four postural archetypes, three leg-alignment patterns, six standing tests — an instructor's eye for what's tight and what's weak.",
       "index.card.enc.desc": "112 classical exercises across mat, reformer, Cadillac and chair — cues, modifications, reference video.",
-      "index.card.scoli.desc": "A Schroth-informed five-phase sequence for the Lehnert-Schroth 3C and 4C curve patterns.",
       "index.card.program.desc": "Drag exercises from the canon into a sequence. Name it, save it. Your programs are always one click away from your name.",
       "index.card.quiz.desc": "Twenty questions across eight topics — sourced directly from the pilates.exe curriculum.",
       "index.card.foot.open": "open",
@@ -397,7 +385,6 @@
       "nav.anatomy": "กายวิภาค",
       "nav.posture": "ท่าทาง",
       "nav.encyclopedia": "คลังท่าฝึก",
-      "nav.scoliosis": "หลังคด",
       "nav.quiz": "ทดสอบความรู้",
       "nav.program": "จัดคลาส",
       "nav.about": "เกี่ยวกับเรา",
@@ -474,11 +461,6 @@
       "enc.empty": "· ไม่เจอท่าที่ตรงเลยล่ะ · ",
       "enc.empty.reset": "รีเซ็ต →",
 
-      // Scoliosis section
-      "scoli.num": "§ 05 · กรณีพิเศษ",
-      "scoli.title.a": "โปรแกรมดูแล",
-      "scoli.title.b": "กระดูกสันหลังคด",
-      "scoli.meta": "Lehnert-Schroth · 3C / 4C · ลำดับ 5 ขั้นตามแนวทาง Schroth",
 
       // Quiz section
       "quiz.num": "§ 07 · ลองวิชา",
@@ -516,9 +498,8 @@
       "coffee.head": "แวะเลี้ยงกาแฟกันได้นะ",
       "coffee.body": "pilates.exe ใช้ฟรีได้ตลอด ไม่มีกั๊กแน่นอนค่ะ ถ้าใครใช้แล้วรู้สึกว่าช่วยให้ฝึกหรือสอนได้ดีขึ้น สนับสนุนค่ากาแฟสักนิด จะได้มีแรงมาอัปเดตระบบให้บ่อย ๆ นะคะ ขอบคุณมาก ๆ เลยค่ะ",
       "coffee.meta": "พร้อมเพย์ · Thai QR · สแกนด้วยแอปธนาคารไหนก็ได้",
-      "membership.intro": "สมัครเพื่อปลดล็อกพื้นที่เฉพาะสมาชิกกันนะ — เข้าไปดูคลังท่าฝึกแบบเต็มๆ ทุกท่ามีคำแนะนำ การปรับท่า และวิดีโออ้างอิงให้ดูประกอบ, ลองโปรแกรมดูแลกระดูกสันหลังคด, แล้วก็ใช้ Program Builder ลากท่าที่ชอบมาจัดคลาสของตัวเองแล้วเซฟเข้าโปรไฟล์ได้เลยล่ะ ฟรีตลอดไปนะ ไม่ต้องใช้บัตรเครดิตเลยค่ะ",
+      "membership.intro": "สมัครเพื่อปลดล็อกพื้นที่เฉพาะสมาชิกกันนะ — เข้าไปดูคลังท่าฝึกแบบเต็มๆ ทุกท่ามีคำแนะนำ การปรับท่า และวิดีโออ้างอิงให้ดูประกอบ, แล้วก็ใช้ Program Builder ลากท่าที่ชอบมาจัดคลาสของตัวเองแล้วเซฟเข้าโปรไฟล์ได้เลยล่ะ ฟรีตลอดไปนะ ไม่ต้องใช้บัตรเครดิตเลยค่ะ",
       "membership.feature.encyclopedia": "คลังท่าฝึก · คำแนะนำ การปรับท่า & วิดีโออ้างอิงครบ 112 ท่า",
-      "membership.feature.scoliosis": "โปรแกรมหลังคด · 5 ขั้นตอนตามแนวทาง Schroth",
       "membership.feature.program": "จัดคลาสเอง · ลาก & วาง · บันทึกเข้าโปรไฟล์",
       "membership.feature.anatomy": "Anatomy module ครบเครื่อง · กล้ามเนื้อ 43 กลุ่ม · 2 ชั้น",
       "membership.feature.posture": "ประเมินท่าทาง & การเคลื่อนไหว · 4 รูปแบบ",
@@ -554,7 +535,6 @@
       "footer.link.encyclopedia": "คลังท่าฝึก",
       "footer.link.posture": "ท่าทาง & การเคลื่อนไหว",
       "footer.link.method": "หลักการ",
-      "footer.link.scoliosis": "โปรแกรมหลังคด",
       "footer.link.quiz": "แบบทดสอบลองวิชา",
       "footer.link.about": "เกี่ยวกับเรา",
       "footer.link.newsletter": "จดหมายข่าว",
@@ -648,7 +628,6 @@
       "lock.errortext": "เกิดข้อผิดพลาดในการปลดล็อกโมดูลนี้นะ",
       "lock.retry": "ลองใหม่",
       "lock.title.encyclopedia": "คลังท่าฝึก",
-      "lock.title.scoliosis": "โปรแกรมหลังคด",
 
       // About page
       "about.eyebrow": "เกี่ยวกับ · ผู้สอน",
@@ -702,8 +681,6 @@
       "about.cert.c1.d": "Finished within 1:54 hours.",
       "about.cert.c2.t": "International Yoga Conference",
       "about.cert.c2.d": "Participant · Yoga Vidya Gurukul (India).",
-      "about.cert.c3.t": "Scoliosis Intervention Training",
-      "about.cert.c3.d": "16-Hour Training — Optimizing Outcomes from Assessments to Exercise Progression · Synergy Pilates Studio.",
       "about.cert.c4.t": "Sound Healing Training",
       "about.cert.c4.d": "Crystal bowls and Tibetan bowls.",
       "about.cert.c5.t": "75-Hour Yoga Therapy & Ayurveda",
@@ -763,7 +740,6 @@
       "index.card.anatomy.desc": "อนาโตมี่แบบกดเล่นได้ กล้ามเนื้อ 43 กลุ่ม เอาเม้าส์ไปวางก็รู้ว่าส่วนไหนเลย คลิกเปิดการ์ดวิธีฝึก — แล้วสลับ layer ไปดูกล้ามเนื้อแกนกลางชั้นลึกได้ด้วยนะ",
       "index.card.posture.desc": "4 รูปแบบท่าทาง 3 แนวขา 6 ท่าเช็คขณะยืน — ฝึกตาให้มองออกว่าตรงไหนตึงและตรงไหนอ่อนแรง",
       "index.card.enc.desc": "ท่าฝึก Classical 112 ท่า ครบทั้ง mat, reformer, Cadillac และ chair — มีคำแนะนำ การปรับท่า และวิดีโออ้างอิงครบเลยล่ะ",
-      "index.card.scoli.desc": "ลำดับฝึก 5 ขั้นตามแนวทาง Schroth สำหรับกระดูกสันหลังคดแบบ Lehnert-Schroth 3C และ 4C นะ",
       "index.card.program.desc": "ลากท่าจากคลังมาจัดลำดับเอง ตั้งชื่อ บันทึกเลย โปรแกรมจะถูกเก็บในโปรไฟล์ อย่าลืมสมัครสมาชิกด้วยนะ!",
       "index.card.quiz.desc": "20 ข้อ 8 หัวข้อ — คัดมาแล้ว",
       "index.card.foot.open": "เปิด",

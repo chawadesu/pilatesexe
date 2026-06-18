@@ -1,7 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
-    "api/encyclopedia.js": { "includeFiles": "api/_data/**" },
-    "api/scoliosis.js": { "includeFiles": "api/_data/**" }
+    "api/encyclopedia.js": { "includeFiles": "api/_data/**" }
   }
 }

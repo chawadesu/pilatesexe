@@ -10,7 +10,6 @@
     { href: "anatomy.html",      page: "anatomy",      i18n: "nav.anatomy",      label: "Anatomy" },
     { href: "posture.html",      page: "posture",      i18n: "nav.posture",      label: "Posture" },
     { href: "encyclopedia.html", page: "encyclopedia", i18n: "nav.encyclopedia", label: "Encyclopedia" },
-    { href: "scoliosis.html",    page: "scoliosis",    i18n: "nav.scoliosis",    label: "Scoliosis" },
     { href: "program.html",      page: "program",      i18n: "nav.program",      label: "Program" },
     { href: "quiz.html",         page: "quiz",         i18n: "nav.quiz",         label: "Quiz" },
     { href: "about.html",        page: "about",        i18n: "nav.about",        label: "About" },
@@ -75,7 +74,6 @@
         <div class="member-menu-eyebrow" data-i18n="member.modules">Your modules</div>
         <a href="anatomy.html" role="menuitem"><span data-i18n="footer.link.anatomy">Anatomy module</span><span class="arr">→</span></a>
         <a href="encyclopedia.html" role="menuitem"><span data-i18n="footer.link.encyclopedia">Encyclopedia</span><span class="arr">→</span></a>
-        <a href="scoliosis.html" role="menuitem"><span data-i18n="footer.link.scoliosis">Scoliosis protocol</span><span class="arr">→</span></a>
         <a href="quiz.html" role="menuitem"><span data-i18n="footer.link.quiz">Interactive quiz</span><span class="arr">→</span></a>
         <div class="member-menu-sep"></div>
         <div class="member-menu-eyebrow" data-i18n="member.programs">Your programs</div>
@@ -102,7 +100,6 @@
             <li><a href="method.html" data-i18n="footer.link.method">The method</a></li>
             <li><a href="anatomy.html" data-i18n="footer.link.anatomy">Anatomy module</a></li>
             <li><a href="posture.html" data-i18n="footer.link.posture">Posture &amp; movement</a></li>
-            <li><a href="scoliosis.html" data-i18n="footer.link.scoliosis">Scoliosis protocol</a></li>
           </ul>
         </div>
         <div>

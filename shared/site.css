@@ -679,7 +679,6 @@ h1.hero-h .ul::after{
 
 /* ══════════ SECTION RHYTHM ══════════ */
 .posture-section,
-.scoliosis-section,
 .quiz-section{padding-block:clamp(80px,12vh,140px);}
 
 /* ══════════ ARTICLES ══════════ */
@@ -1006,7 +1005,6 @@ footer.colophon .l{display:flex;gap:16px;}
   .method,
   .encyclopedia-section,
   .posture-section,
-  .scoliosis-section,
   .quiz-section,
   .program-section,
   .pricing,
